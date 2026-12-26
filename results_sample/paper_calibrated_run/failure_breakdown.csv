@@ -1,0 +1,12 @@
+architecture,failure_mode,status,error_code,runs,success_rate
+direct,none,execution_error,TASK_NOT_COMPLETED,36,0.0
+direct,none,success,,50,1.0
+direct,schema_mismatch,execution_error,RAW_KEY_OR_TYPE_ERROR,6,0.0
+direct,schema_mismatch,success,,11,1.0
+direct,timeout_or_unavailable,success,,11,1.0
+direct,timeout_or_unavailable,timeout,RAW_TIMEOUT_OR_UNAVAILABLE,6,0.0
+protocol_mediated,none,execution_error,TASK_NOT_COMPLETED,8,0.0
+protocol_mediated,none,success,,78,1.0
+protocol_mediated,schema_mismatch,success,,15,1.0
+protocol_mediated,schema_mismatch,validation_error,SCHEMA_VALIDATION_FAILED,2,0.0
+protocol_mediated,timeout_or_unavailable,success,,17,1.0

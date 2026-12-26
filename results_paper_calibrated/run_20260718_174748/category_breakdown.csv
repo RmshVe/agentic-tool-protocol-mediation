@@ -1,0 +1,15 @@
+architecture,category,runs,success_rate,avg_latency_ms,avg_retries
+direct,search,18,0.5556,790.65,0.0
+direct,retrieval,17,0.5882,786.471,0.1176
+direct,database,17,0.6471,787.836,0.2353
+direct,api,17,0.5882,792.83,0.1176
+direct,multi_tool,17,0.5294,785.269,0.0588
+direct,schema_mismatch,17,0.6471,789.667,0.0588
+direct,transient_failure,17,0.6471,797.239,0.0
+protocol_mediated,search,18,0.9444,792.241,0.0556
+protocol_mediated,retrieval,17,1.0,818.755,0.0588
+protocol_mediated,database,17,0.8235,816.593,0.1176
+protocol_mediated,api,17,0.8824,808.759,0.1176
+protocol_mediated,multi_tool,17,0.8824,807.53,0.1176
+protocol_mediated,schema_mismatch,17,0.8824,813.324,0.1176
+protocol_mediated,transient_failure,17,1.0,813.844,0.0588

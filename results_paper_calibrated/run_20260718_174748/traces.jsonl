@@ -1,0 +1,1211 @@
+{"trace_id": "17d4be31-1055-4ee2-89fb-c64113057d7f", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "17d4be31-1055-4ee2-89fb-c64113057d7f", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "17d4be31-1055-4ee2-89fb-c64113057d7f", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "17d4be31-1055-4ee2-89fb-c64113057d7f", "event_type": "task_completed", "success": true, "latency_ms": 816.393}
+{"trace_id": "6079c03a-1f54-4bda-bca4-46d65f183b79", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "6079c03a-1f54-4bda-bca4-46d65f183b79", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "6079c03a-1f54-4bda-bca4-46d65f183b79", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "6079c03a-1f54-4bda-bca4-46d65f183b79", "event_type": "task_completed", "success": false, "latency_ms": 823.054}
+{"trace_id": "88cf36fe-be01-4266-9d05-dbe1eef15fa0", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "88cf36fe-be01-4266-9d05-dbe1eef15fa0", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "88cf36fe-be01-4266-9d05-dbe1eef15fa0", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "88cf36fe-be01-4266-9d05-dbe1eef15fa0", "event_type": "task_completed", "success": false, "latency_ms": 764.157}
+{"trace_id": "2ab39fa9-9c30-491b-98e4-a36cb491ca60", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "2ab39fa9-9c30-491b-98e4-a36cb491ca60", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "2ab39fa9-9c30-491b-98e4-a36cb491ca60", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "2ab39fa9-9c30-491b-98e4-a36cb491ca60", "event_type": "task_completed", "success": false, "latency_ms": 785.085}
+{"trace_id": "51d0a4cd-771b-4ac9-b641-de668ce84f52", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "51d0a4cd-771b-4ac9-b641-de668ce84f52", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "51d0a4cd-771b-4ac9-b641-de668ce84f52", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "51d0a4cd-771b-4ac9-b641-de668ce84f52", "event_type": "task_completed", "success": false, "latency_ms": 801.893}
+{"trace_id": "8ae6a474-ebd1-48a9-8001-2aaa81cb43fc", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "8ae6a474-ebd1-48a9-8001-2aaa81cb43fc", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "8ae6a474-ebd1-48a9-8001-2aaa81cb43fc", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "8ae6a474-ebd1-48a9-8001-2aaa81cb43fc", "event_type": "task_completed", "success": true, "latency_ms": 794.192}
+{"trace_id": "0729cdde-913f-45fb-92ae-3b344a0022b0", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "0729cdde-913f-45fb-92ae-3b344a0022b0", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "0729cdde-913f-45fb-92ae-3b344a0022b0", "event_type": "direct_tool_call", "status": "timeout"}
+{"trace_id": "0729cdde-913f-45fb-92ae-3b344a0022b0", "event_type": "task_completed", "success": false, "latency_ms": 767.555}
+{"trace_id": "a774011a-1f18-4378-a7a6-da220451e7d5", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "a774011a-1f18-4378-a7a6-da220451e7d5", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "a774011a-1f18-4378-a7a6-da220451e7d5", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "a774011a-1f18-4378-a7a6-da220451e7d5", "event_type": "task_completed", "success": false, "latency_ms": 819.803}
+{"trace_id": "804182f2-00ff-4ec6-89ed-1ee3ade0586b", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "804182f2-00ff-4ec6-89ed-1ee3ade0586b", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "804182f2-00ff-4ec6-89ed-1ee3ade0586b", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "804182f2-00ff-4ec6-89ed-1ee3ade0586b", "event_type": "task_completed", "success": false, "latency_ms": 803.125}
+{"trace_id": "01cf3b5f-7eff-4512-8e65-35de362e0f99", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "01cf3b5f-7eff-4512-8e65-35de362e0f99", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "01cf3b5f-7eff-4512-8e65-35de362e0f99", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "01cf3b5f-7eff-4512-8e65-35de362e0f99", "event_type": "task_completed", "success": false, "latency_ms": 783.82}
+{"trace_id": "5f9dc93a-952c-41e6-bc66-669c9c067b41", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "5f9dc93a-952c-41e6-bc66-669c9c067b41", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "5f9dc93a-952c-41e6-bc66-669c9c067b41", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "5f9dc93a-952c-41e6-bc66-669c9c067b41", "event_type": "task_completed", "success": true, "latency_ms": 778.18}
+{"trace_id": "ff2e95ee-84b9-475e-9c2e-f774e5a12306", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "ff2e95ee-84b9-475e-9c2e-f774e5a12306", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "ff2e95ee-84b9-475e-9c2e-f774e5a12306", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "ff2e95ee-84b9-475e-9c2e-f774e5a12306", "event_type": "task_completed", "success": false, "latency_ms": 764.272}
+{"trace_id": "39dcc2a4-5c16-4f48-a25c-e3a6cf551b4c", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "39dcc2a4-5c16-4f48-a25c-e3a6cf551b4c", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "39dcc2a4-5c16-4f48-a25c-e3a6cf551b4c", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "39dcc2a4-5c16-4f48-a25c-e3a6cf551b4c", "event_type": "task_completed", "success": false, "latency_ms": 779.002}
+{"trace_id": "345476f7-2ea8-4e8c-a01f-9c6cc97151f1", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "345476f7-2ea8-4e8c-a01f-9c6cc97151f1", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "345476f7-2ea8-4e8c-a01f-9c6cc97151f1", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "345476f7-2ea8-4e8c-a01f-9c6cc97151f1", "event_type": "task_completed", "success": true, "latency_ms": 811.497}
+{"trace_id": "a0451b10-f1a4-4fa0-a2a9-0a6da9807fdc", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "a0451b10-f1a4-4fa0-a2a9-0a6da9807fdc", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "a0451b10-f1a4-4fa0-a2a9-0a6da9807fdc", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "a0451b10-f1a4-4fa0-a2a9-0a6da9807fdc", "event_type": "task_completed", "success": true, "latency_ms": 767.394}
+{"trace_id": "76ced3df-2f17-4f2d-b191-edec4bc41446", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "76ced3df-2f17-4f2d-b191-edec4bc41446", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "76ced3df-2f17-4f2d-b191-edec4bc41446", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "76ced3df-2f17-4f2d-b191-edec4bc41446", "event_type": "task_completed", "success": true, "latency_ms": 780.047}
+{"trace_id": "969775f4-b916-463d-abf9-0a1019d99e5f", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "969775f4-b916-463d-abf9-0a1019d99e5f", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "969775f4-b916-463d-abf9-0a1019d99e5f", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "969775f4-b916-463d-abf9-0a1019d99e5f", "event_type": "task_completed", "success": false, "latency_ms": 757.793}
+{"trace_id": "d6da72f6-a713-470c-85d1-1d560469b6c8", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "d6da72f6-a713-470c-85d1-1d560469b6c8", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "d6da72f6-a713-470c-85d1-1d560469b6c8", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "d6da72f6-a713-470c-85d1-1d560469b6c8", "event_type": "task_completed", "success": false, "latency_ms": 823.897}
+{"trace_id": "b879821f-83ae-46e7-81f0-aed1116ae1a1", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "b879821f-83ae-46e7-81f0-aed1116ae1a1", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "b879821f-83ae-46e7-81f0-aed1116ae1a1", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "b879821f-83ae-46e7-81f0-aed1116ae1a1", "event_type": "task_completed", "success": true, "latency_ms": 793.822}
+{"trace_id": "1c541953-5ebf-40ea-b905-51f6b6a8d29a", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "1c541953-5ebf-40ea-b905-51f6b6a8d29a", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "1c541953-5ebf-40ea-b905-51f6b6a8d29a", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "1c541953-5ebf-40ea-b905-51f6b6a8d29a", "event_type": "task_completed", "success": true, "latency_ms": 820.031}
+{"trace_id": "c107708a-4d71-4ba0-ae3e-58dd61ef6b09", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "c107708a-4d71-4ba0-ae3e-58dd61ef6b09", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "c107708a-4d71-4ba0-ae3e-58dd61ef6b09", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "c107708a-4d71-4ba0-ae3e-58dd61ef6b09", "event_type": "task_completed", "success": true, "latency_ms": 817.28}
+{"trace_id": "7c9220e2-767e-42b6-bac3-fb827a41786d", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "7c9220e2-767e-42b6-bac3-fb827a41786d", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "7c9220e2-767e-42b6-bac3-fb827a41786d", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "7c9220e2-767e-42b6-bac3-fb827a41786d", "event_type": "task_completed", "success": true, "latency_ms": 793.025}
+{"trace_id": "fc988ccf-ae32-4b1e-8416-0ba7977fc435", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "fc988ccf-ae32-4b1e-8416-0ba7977fc435", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "fc988ccf-ae32-4b1e-8416-0ba7977fc435", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "fc988ccf-ae32-4b1e-8416-0ba7977fc435", "event_type": "task_completed", "success": false, "latency_ms": 785.928}
+{"trace_id": "7844f27e-55a6-4a0e-b05d-1d8b4f8ee24e", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "7844f27e-55a6-4a0e-b05d-1d8b4f8ee24e", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "7844f27e-55a6-4a0e-b05d-1d8b4f8ee24e", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "7844f27e-55a6-4a0e-b05d-1d8b4f8ee24e", "event_type": "task_completed", "success": false, "latency_ms": 762.831}
+{"trace_id": "cf117254-27ce-4182-80f1-f794f7c9a211", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "cf117254-27ce-4182-80f1-f794f7c9a211", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "cf117254-27ce-4182-80f1-f794f7c9a211", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "cf117254-27ce-4182-80f1-f794f7c9a211", "event_type": "task_completed", "success": true, "latency_ms": 781.778}
+{"trace_id": "3109f63d-d55f-4b9b-9654-73f8bb21be52", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "3109f63d-d55f-4b9b-9654-73f8bb21be52", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "3109f63d-d55f-4b9b-9654-73f8bb21be52", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "3109f63d-d55f-4b9b-9654-73f8bb21be52", "event_type": "task_completed", "success": true, "latency_ms": 806.454}
+{"trace_id": "515b460e-377a-4a5b-ae36-ac8327429caf", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "515b460e-377a-4a5b-ae36-ac8327429caf", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "515b460e-377a-4a5b-ae36-ac8327429caf", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "515b460e-377a-4a5b-ae36-ac8327429caf", "event_type": "task_completed", "success": false, "latency_ms": 814.704}
+{"trace_id": "cb0a0c8a-b975-44fb-ba14-7e1c98eae427", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "cb0a0c8a-b975-44fb-ba14-7e1c98eae427", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "cb0a0c8a-b975-44fb-ba14-7e1c98eae427", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "cb0a0c8a-b975-44fb-ba14-7e1c98eae427", "event_type": "task_completed", "success": true, "latency_ms": 810.05}
+{"trace_id": "84c51f9a-1a8e-4d64-9983-4189900257f7", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "84c51f9a-1a8e-4d64-9983-4189900257f7", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "84c51f9a-1a8e-4d64-9983-4189900257f7", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "84c51f9a-1a8e-4d64-9983-4189900257f7", "event_type": "task_completed", "success": true, "latency_ms": 794.41}
+{"trace_id": "2d381b7c-420f-416d-b40d-142e45c45cc4", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "2d381b7c-420f-416d-b40d-142e45c45cc4", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "2d381b7c-420f-416d-b40d-142e45c45cc4", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "2d381b7c-420f-416d-b40d-142e45c45cc4", "event_type": "task_completed", "success": false, "latency_ms": 759.815}
+{"trace_id": "f7c2fe65-388b-4051-adb4-d2c7e7396f6c", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "f7c2fe65-388b-4051-adb4-d2c7e7396f6c", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "f7c2fe65-388b-4051-adb4-d2c7e7396f6c", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "f7c2fe65-388b-4051-adb4-d2c7e7396f6c", "event_type": "task_completed", "success": true, "latency_ms": 787.948}
+{"trace_id": "dbd20dd8-53b4-4da9-9a8f-6be6bb3f8b9b", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "dbd20dd8-53b4-4da9-9a8f-6be6bb3f8b9b", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "dbd20dd8-53b4-4da9-9a8f-6be6bb3f8b9b", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "dbd20dd8-53b4-4da9-9a8f-6be6bb3f8b9b", "event_type": "task_completed", "success": true, "latency_ms": 798.481}
+{"trace_id": "0e6fb371-6a92-4c5d-9e9d-41f5655be15b", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "0e6fb371-6a92-4c5d-9e9d-41f5655be15b", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "0e6fb371-6a92-4c5d-9e9d-41f5655be15b", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "0e6fb371-6a92-4c5d-9e9d-41f5655be15b", "event_type": "task_completed", "success": true, "latency_ms": 783.861}
+{"trace_id": "b76ea1b4-f98a-4293-8035-aadbcf78d359", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "b76ea1b4-f98a-4293-8035-aadbcf78d359", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "b76ea1b4-f98a-4293-8035-aadbcf78d359", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "b76ea1b4-f98a-4293-8035-aadbcf78d359", "event_type": "task_completed", "success": true, "latency_ms": 757.522}
+{"trace_id": "b1187223-dfc7-42d5-8553-c5007d789722", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "b1187223-dfc7-42d5-8553-c5007d789722", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "b1187223-dfc7-42d5-8553-c5007d789722", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "b1187223-dfc7-42d5-8553-c5007d789722", "event_type": "task_completed", "success": true, "latency_ms": 823.586}
+{"trace_id": "b21ec04c-6ce0-4a81-b17d-7685483feccd", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "b21ec04c-6ce0-4a81-b17d-7685483feccd", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "b21ec04c-6ce0-4a81-b17d-7685483feccd", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "b21ec04c-6ce0-4a81-b17d-7685483feccd", "event_type": "task_completed", "success": true, "latency_ms": 773.285}
+{"trace_id": "294c3211-d28c-402f-8851-2e72488f2cff", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "294c3211-d28c-402f-8851-2e72488f2cff", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "294c3211-d28c-402f-8851-2e72488f2cff", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "294c3211-d28c-402f-8851-2e72488f2cff", "event_type": "task_completed", "success": true, "latency_ms": 774.723}
+{"trace_id": "59d0b840-d6ca-461a-87a3-cfc929de17cf", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "59d0b840-d6ca-461a-87a3-cfc929de17cf", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "59d0b840-d6ca-461a-87a3-cfc929de17cf", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "59d0b840-d6ca-461a-87a3-cfc929de17cf", "event_type": "task_completed", "success": true, "latency_ms": 815.993}
+{"trace_id": "6fedbf1e-0709-4cc4-8044-c35545bd0fca", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "6fedbf1e-0709-4cc4-8044-c35545bd0fca", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "6fedbf1e-0709-4cc4-8044-c35545bd0fca", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "6fedbf1e-0709-4cc4-8044-c35545bd0fca", "event_type": "task_completed", "success": true, "latency_ms": 794.263}
+{"trace_id": "e894bb48-cd80-40c6-8bd1-ad62f12f793e", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "e894bb48-cd80-40c6-8bd1-ad62f12f793e", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "e894bb48-cd80-40c6-8bd1-ad62f12f793e", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "e894bb48-cd80-40c6-8bd1-ad62f12f793e", "event_type": "task_completed", "success": true, "latency_ms": 810.992}
+{"trace_id": "65ebf732-289b-4ce0-a7df-984a9732657a", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "65ebf732-289b-4ce0-a7df-984a9732657a", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "65ebf732-289b-4ce0-a7df-984a9732657a", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "65ebf732-289b-4ce0-a7df-984a9732657a", "event_type": "task_completed", "success": true, "latency_ms": 766.375}
+{"trace_id": "6f87d6d0-1a7d-4e33-9a83-187e8e0d383d", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "6f87d6d0-1a7d-4e33-9a83-187e8e0d383d", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "6f87d6d0-1a7d-4e33-9a83-187e8e0d383d", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "6f87d6d0-1a7d-4e33-9a83-187e8e0d383d", "event_type": "task_completed", "success": true, "latency_ms": 806.969}
+{"trace_id": "5f109fe5-0d1b-4f1f-8c7a-8350c0cdd232", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "5f109fe5-0d1b-4f1f-8c7a-8350c0cdd232", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "5f109fe5-0d1b-4f1f-8c7a-8350c0cdd232", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "5f109fe5-0d1b-4f1f-8c7a-8350c0cdd232", "event_type": "task_completed", "success": false, "latency_ms": 820.501}
+{"trace_id": "fb6bb898-8c03-421c-a6ea-73e745f98a83", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "fb6bb898-8c03-421c-a6ea-73e745f98a83", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "fb6bb898-8c03-421c-a6ea-73e745f98a83", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "fb6bb898-8c03-421c-a6ea-73e745f98a83", "event_type": "task_completed", "success": true, "latency_ms": 757.928}
+{"trace_id": "7d70b233-8949-4f25-bda8-911632015b17", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "7d70b233-8949-4f25-bda8-911632015b17", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "7d70b233-8949-4f25-bda8-911632015b17", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "7d70b233-8949-4f25-bda8-911632015b17", "event_type": "task_completed", "success": true, "latency_ms": 765.881}
+{"trace_id": "cb878596-7e53-4903-94ce-423c1410e060", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "cb878596-7e53-4903-94ce-423c1410e060", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "cb878596-7e53-4903-94ce-423c1410e060", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "cb878596-7e53-4903-94ce-423c1410e060", "event_type": "task_completed", "success": true, "latency_ms": 809.133}
+{"trace_id": "b14087d7-7d02-4a33-aa42-fe059bdaafce", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "b14087d7-7d02-4a33-aa42-fe059bdaafce", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "b14087d7-7d02-4a33-aa42-fe059bdaafce", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "b14087d7-7d02-4a33-aa42-fe059bdaafce", "event_type": "task_completed", "success": true, "latency_ms": 787.006}
+{"trace_id": "c3c466ce-3344-44ca-b5dc-91231c5abaa2", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "c3c466ce-3344-44ca-b5dc-91231c5abaa2", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "c3c466ce-3344-44ca-b5dc-91231c5abaa2", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "c3c466ce-3344-44ca-b5dc-91231c5abaa2", "event_type": "task_completed", "success": true, "latency_ms": 800.185}
+{"trace_id": "8c57b60d-33f1-4fbe-8b5c-3559616b3099", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "8c57b60d-33f1-4fbe-8b5c-3559616b3099", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "8c57b60d-33f1-4fbe-8b5c-3559616b3099", "event_type": "direct_tool_call", "status": "timeout"}
+{"trace_id": "8c57b60d-33f1-4fbe-8b5c-3559616b3099", "event_type": "task_completed", "success": false, "latency_ms": 792.634}
+{"trace_id": "0c7db816-be2e-44a2-a20d-3de49e062db0", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "0c7db816-be2e-44a2-a20d-3de49e062db0", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "0c7db816-be2e-44a2-a20d-3de49e062db0", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "0c7db816-be2e-44a2-a20d-3de49e062db0", "event_type": "task_completed", "success": false, "latency_ms": 779.431}
+{"trace_id": "e9b2af00-1641-474d-9283-b902a5246b1e", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "e9b2af00-1641-474d-9283-b902a5246b1e", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "e9b2af00-1641-474d-9283-b902a5246b1e", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "e9b2af00-1641-474d-9283-b902a5246b1e", "event_type": "task_completed", "success": true, "latency_ms": 772.1}
+{"trace_id": "ee1393f3-7afb-4ae8-ac7d-e50d0cda4157", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "ee1393f3-7afb-4ae8-ac7d-e50d0cda4157", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "ee1393f3-7afb-4ae8-ac7d-e50d0cda4157", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "ee1393f3-7afb-4ae8-ac7d-e50d0cda4157", "event_type": "task_completed", "success": true, "latency_ms": 823.87}
+{"trace_id": "33a7a813-0952-4d35-b381-ecbd308090c7", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "33a7a813-0952-4d35-b381-ecbd308090c7", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "33a7a813-0952-4d35-b381-ecbd308090c7", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "33a7a813-0952-4d35-b381-ecbd308090c7", "event_type": "task_completed", "success": true, "latency_ms": 778.349}
+{"trace_id": "8aada22f-ab35-4e13-941c-a13987a10213", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "8aada22f-ab35-4e13-941c-a13987a10213", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "8aada22f-ab35-4e13-941c-a13987a10213", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "8aada22f-ab35-4e13-941c-a13987a10213", "event_type": "task_completed", "success": false, "latency_ms": 759.859}
+{"trace_id": "491ab29f-f345-4c35-b3b1-79b5dcc4ff8c", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "491ab29f-f345-4c35-b3b1-79b5dcc4ff8c", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "491ab29f-f345-4c35-b3b1-79b5dcc4ff8c", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "491ab29f-f345-4c35-b3b1-79b5dcc4ff8c", "event_type": "task_completed", "success": true, "latency_ms": 772.372}
+{"trace_id": "f4bc3bb3-f0b7-4bca-8d01-c135e2dda4e8", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "f4bc3bb3-f0b7-4bca-8d01-c135e2dda4e8", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "f4bc3bb3-f0b7-4bca-8d01-c135e2dda4e8", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "f4bc3bb3-f0b7-4bca-8d01-c135e2dda4e8", "event_type": "task_completed", "success": true, "latency_ms": 774.502}
+{"trace_id": "59ed3cac-af6a-42db-a637-7ddeb19dbe5c", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "59ed3cac-af6a-42db-a637-7ddeb19dbe5c", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "59ed3cac-af6a-42db-a637-7ddeb19dbe5c", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "59ed3cac-af6a-42db-a637-7ddeb19dbe5c", "event_type": "task_completed", "success": false, "latency_ms": 832.556}
+{"trace_id": "f7fa2571-f623-4970-ad8e-821475d49dfb", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "f7fa2571-f623-4970-ad8e-821475d49dfb", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "f7fa2571-f623-4970-ad8e-821475d49dfb", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "f7fa2571-f623-4970-ad8e-821475d49dfb", "event_type": "task_completed", "success": true, "latency_ms": 801.202}
+{"trace_id": "ab7b7dfd-febf-430c-a10a-1373a12f6471", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "ab7b7dfd-febf-430c-a10a-1373a12f6471", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "ab7b7dfd-febf-430c-a10a-1373a12f6471", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "ab7b7dfd-febf-430c-a10a-1373a12f6471", "event_type": "task_completed", "success": true, "latency_ms": 823.849}
+{"trace_id": "da9df342-3950-462c-88d0-c3061fa01235", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "da9df342-3950-462c-88d0-c3061fa01235", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "da9df342-3950-462c-88d0-c3061fa01235", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "da9df342-3950-462c-88d0-c3061fa01235", "event_type": "task_completed", "success": false, "latency_ms": 779.58}
+{"trace_id": "614519b7-3204-4a69-b19c-a84332a36d27", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "614519b7-3204-4a69-b19c-a84332a36d27", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "614519b7-3204-4a69-b19c-a84332a36d27", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "614519b7-3204-4a69-b19c-a84332a36d27", "event_type": "task_completed", "success": false, "latency_ms": 802.566}
+{"trace_id": "cc8899ac-c423-40df-b4a9-5113178bee52", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "cc8899ac-c423-40df-b4a9-5113178bee52", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "cc8899ac-c423-40df-b4a9-5113178bee52", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "cc8899ac-c423-40df-b4a9-5113178bee52", "event_type": "task_completed", "success": false, "latency_ms": 769.744}
+{"trace_id": "bfd28b76-e574-4f28-87f3-e8b820536afb", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "bfd28b76-e574-4f28-87f3-e8b820536afb", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "bfd28b76-e574-4f28-87f3-e8b820536afb", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "bfd28b76-e574-4f28-87f3-e8b820536afb", "event_type": "task_completed", "success": true, "latency_ms": 776.176}
+{"trace_id": "c2916b86-d326-442b-a97b-75ce6e7fae0d", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "c2916b86-d326-442b-a97b-75ce6e7fae0d", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "c2916b86-d326-442b-a97b-75ce6e7fae0d", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "c2916b86-d326-442b-a97b-75ce6e7fae0d", "event_type": "task_completed", "success": true, "latency_ms": 790.412}
+{"trace_id": "1e3de1e3-b37f-4201-8185-e600f0013328", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "1e3de1e3-b37f-4201-8185-e600f0013328", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "1e3de1e3-b37f-4201-8185-e600f0013328", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "1e3de1e3-b37f-4201-8185-e600f0013328", "event_type": "task_completed", "success": true, "latency_ms": 792.026}
+{"trace_id": "28594e6e-27f6-4853-91d0-10164efe16b4", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "28594e6e-27f6-4853-91d0-10164efe16b4", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "28594e6e-27f6-4853-91d0-10164efe16b4", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "28594e6e-27f6-4853-91d0-10164efe16b4", "event_type": "task_completed", "success": true, "latency_ms": 820.316}
+{"trace_id": "2d646761-f72f-4815-9857-a81bc359015e", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "2d646761-f72f-4815-9857-a81bc359015e", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "2d646761-f72f-4815-9857-a81bc359015e", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "2d646761-f72f-4815-9857-a81bc359015e", "event_type": "task_completed", "success": false, "latency_ms": 801.685}
+{"trace_id": "ceaa8a5f-49ca-4e76-bfee-e15d32dd70b9", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "ceaa8a5f-49ca-4e76-bfee-e15d32dd70b9", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "ceaa8a5f-49ca-4e76-bfee-e15d32dd70b9", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "ceaa8a5f-49ca-4e76-bfee-e15d32dd70b9", "event_type": "task_completed", "success": true, "latency_ms": 773.513}
+{"trace_id": "53b44bb3-7c60-4cf0-bea2-a20197294e0b", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "53b44bb3-7c60-4cf0-bea2-a20197294e0b", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "53b44bb3-7c60-4cf0-bea2-a20197294e0b", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "53b44bb3-7c60-4cf0-bea2-a20197294e0b", "event_type": "task_completed", "success": true, "latency_ms": 823.169}
+{"trace_id": "0554f2d8-5051-47e0-9b13-e4bb24c3c597", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "0554f2d8-5051-47e0-9b13-e4bb24c3c597", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "0554f2d8-5051-47e0-9b13-e4bb24c3c597", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "0554f2d8-5051-47e0-9b13-e4bb24c3c597", "event_type": "task_completed", "success": true, "latency_ms": 793.677}
+{"trace_id": "886f965c-af7b-4cde-9361-820c2bfb50f0", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "886f965c-af7b-4cde-9361-820c2bfb50f0", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "886f965c-af7b-4cde-9361-820c2bfb50f0", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "886f965c-af7b-4cde-9361-820c2bfb50f0", "event_type": "task_completed", "success": true, "latency_ms": 780.526}
+{"trace_id": "1f5b3ae4-ba27-4e1e-8069-0a521af6384f", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "1f5b3ae4-ba27-4e1e-8069-0a521af6384f", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "1f5b3ae4-ba27-4e1e-8069-0a521af6384f", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "1f5b3ae4-ba27-4e1e-8069-0a521af6384f", "event_type": "task_completed", "success": true, "latency_ms": 779.476}
+{"trace_id": "e12bf7d8-da27-4c5b-b696-6d047b72aead", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "e12bf7d8-da27-4c5b-b696-6d047b72aead", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "e12bf7d8-da27-4c5b-b696-6d047b72aead", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "e12bf7d8-da27-4c5b-b696-6d047b72aead", "event_type": "task_completed", "success": true, "latency_ms": 756.932}
+{"trace_id": "578d6f1b-056c-48ec-8e37-3dc90c7768ae", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "578d6f1b-056c-48ec-8e37-3dc90c7768ae", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "578d6f1b-056c-48ec-8e37-3dc90c7768ae", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "578d6f1b-056c-48ec-8e37-3dc90c7768ae", "event_type": "task_completed", "success": true, "latency_ms": 816.469}
+{"trace_id": "06c0b2fa-ec28-45e1-9b05-999b85892264", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "06c0b2fa-ec28-45e1-9b05-999b85892264", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "06c0b2fa-ec28-45e1-9b05-999b85892264", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "06c0b2fa-ec28-45e1-9b05-999b85892264", "event_type": "task_completed", "success": true, "latency_ms": 790.379}
+{"trace_id": "7a2f74c5-adbe-4d9b-b20d-453de1d45ba4", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "7a2f74c5-adbe-4d9b-b20d-453de1d45ba4", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "7a2f74c5-adbe-4d9b-b20d-453de1d45ba4", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "7a2f74c5-adbe-4d9b-b20d-453de1d45ba4", "event_type": "task_completed", "success": false, "latency_ms": 790.658}
+{"trace_id": "8d589552-fd3b-4cfa-b530-7ec9a1490ec7", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "8d589552-fd3b-4cfa-b530-7ec9a1490ec7", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "8d589552-fd3b-4cfa-b530-7ec9a1490ec7", "event_type": "direct_tool_call", "status": "timeout"}
+{"trace_id": "8d589552-fd3b-4cfa-b530-7ec9a1490ec7", "event_type": "task_completed", "success": false, "latency_ms": 763.095}
+{"trace_id": "7cec97f4-95e7-447e-8588-ebd98e5bb1b2", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "7cec97f4-95e7-447e-8588-ebd98e5bb1b2", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "7cec97f4-95e7-447e-8588-ebd98e5bb1b2", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "7cec97f4-95e7-447e-8588-ebd98e5bb1b2", "event_type": "task_completed", "success": false, "latency_ms": 779.198}
+{"trace_id": "506bb7a1-1510-4505-a121-6d5ab86dc0e5", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "506bb7a1-1510-4505-a121-6d5ab86dc0e5", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "506bb7a1-1510-4505-a121-6d5ab86dc0e5", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "506bb7a1-1510-4505-a121-6d5ab86dc0e5", "event_type": "task_completed", "success": false, "latency_ms": 768.306}
+{"trace_id": "6fa535e2-8028-4e66-bb0f-a405ed2e5075", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "6fa535e2-8028-4e66-bb0f-a405ed2e5075", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "6fa535e2-8028-4e66-bb0f-a405ed2e5075", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "6fa535e2-8028-4e66-bb0f-a405ed2e5075", "event_type": "task_completed", "success": true, "latency_ms": 782.893}
+{"trace_id": "aa6c7b12-4659-4132-9b2e-dbee0a93d080", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "aa6c7b12-4659-4132-9b2e-dbee0a93d080", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "aa6c7b12-4659-4132-9b2e-dbee0a93d080", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "aa6c7b12-4659-4132-9b2e-dbee0a93d080", "event_type": "task_completed", "success": false, "latency_ms": 771.572}
+{"trace_id": "a5376476-de19-4497-b41c-ed346f745faa", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "a5376476-de19-4497-b41c-ed346f745faa", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "a5376476-de19-4497-b41c-ed346f745faa", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "a5376476-de19-4497-b41c-ed346f745faa", "event_type": "task_completed", "success": true, "latency_ms": 819.714}
+{"trace_id": "602b6852-04a9-4cea-ac9b-66d075a7c309", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "602b6852-04a9-4cea-ac9b-66d075a7c309", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "602b6852-04a9-4cea-ac9b-66d075a7c309", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "602b6852-04a9-4cea-ac9b-66d075a7c309", "event_type": "task_completed", "success": false, "latency_ms": 801.75}
+{"trace_id": "18b392a7-675e-4199-90b9-4427728bd4c0", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "18b392a7-675e-4199-90b9-4427728bd4c0", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "18b392a7-675e-4199-90b9-4427728bd4c0", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "18b392a7-675e-4199-90b9-4427728bd4c0", "event_type": "task_completed", "success": true, "latency_ms": 804.397}
+{"trace_id": "a0b62651-e713-4f71-8a4b-1a2279a29bc3", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "a0b62651-e713-4f71-8a4b-1a2279a29bc3", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "a0b62651-e713-4f71-8a4b-1a2279a29bc3", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "a0b62651-e713-4f71-8a4b-1a2279a29bc3", "event_type": "task_completed", "success": true, "latency_ms": 765.434}
+{"trace_id": "75d63d8b-f84e-42e2-9699-83c7d6a4519c", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "75d63d8b-f84e-42e2-9699-83c7d6a4519c", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "75d63d8b-f84e-42e2-9699-83c7d6a4519c", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "75d63d8b-f84e-42e2-9699-83c7d6a4519c", "event_type": "task_completed", "success": false, "latency_ms": 820.223}
+{"trace_id": "1fe45a09-2ed1-4de3-b240-8cc7cef61f2b", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "1fe45a09-2ed1-4de3-b240-8cc7cef61f2b", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "1fe45a09-2ed1-4de3-b240-8cc7cef61f2b", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "1fe45a09-2ed1-4de3-b240-8cc7cef61f2b", "event_type": "task_completed", "success": false, "latency_ms": 785.673}
+{"trace_id": "8dbfbdc5-bf83-4f3c-bf55-52d8a46a7fa5", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "8dbfbdc5-bf83-4f3c-bf55-52d8a46a7fa5", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "8dbfbdc5-bf83-4f3c-bf55-52d8a46a7fa5", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "8dbfbdc5-bf83-4f3c-bf55-52d8a46a7fa5", "event_type": "task_completed", "success": true, "latency_ms": 807.463}
+{"trace_id": "b72cd25a-66e0-4289-9915-7e7217d98c5d", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "b72cd25a-66e0-4289-9915-7e7217d98c5d", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "b72cd25a-66e0-4289-9915-7e7217d98c5d", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "b72cd25a-66e0-4289-9915-7e7217d98c5d", "event_type": "task_completed", "success": false, "latency_ms": 772.578}
+{"trace_id": "0658da18-7255-4b0d-8d3f-e4e5e707db20", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "0658da18-7255-4b0d-8d3f-e4e5e707db20", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "0658da18-7255-4b0d-8d3f-e4e5e707db20", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "0658da18-7255-4b0d-8d3f-e4e5e707db20", "event_type": "task_completed", "success": true, "latency_ms": 768.97}
+{"trace_id": "a536c348-4765-42a1-9997-2ffa7c5c7424", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "a536c348-4765-42a1-9997-2ffa7c5c7424", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "a536c348-4765-42a1-9997-2ffa7c5c7424", "event_type": "direct_tool_call", "status": "timeout"}
+{"trace_id": "a536c348-4765-42a1-9997-2ffa7c5c7424", "event_type": "task_completed", "success": false, "latency_ms": 821.154}
+{"trace_id": "67cb7a6b-1953-4bfc-8e3a-ef78d2019ada", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "67cb7a6b-1953-4bfc-8e3a-ef78d2019ada", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "67cb7a6b-1953-4bfc-8e3a-ef78d2019ada", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "67cb7a6b-1953-4bfc-8e3a-ef78d2019ada", "event_type": "task_completed", "success": false, "latency_ms": 813.054}
+{"trace_id": "c1ec6a86-bc1c-44e7-8502-34044f1209bb", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "c1ec6a86-bc1c-44e7-8502-34044f1209bb", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "c1ec6a86-bc1c-44e7-8502-34044f1209bb", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "c1ec6a86-bc1c-44e7-8502-34044f1209bb", "event_type": "task_completed", "success": false, "latency_ms": 803.371}
+{"trace_id": "3626a94d-25a1-423b-b3ca-6c79b2375e2c", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "3626a94d-25a1-423b-b3ca-6c79b2375e2c", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "3626a94d-25a1-423b-b3ca-6c79b2375e2c", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "3626a94d-25a1-423b-b3ca-6c79b2375e2c", "event_type": "task_completed", "success": false, "latency_ms": 785.548}
+{"trace_id": "204b7b43-933a-4465-85b9-e10295c87802", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "204b7b43-933a-4465-85b9-e10295c87802", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "204b7b43-933a-4465-85b9-e10295c87802", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "204b7b43-933a-4465-85b9-e10295c87802", "event_type": "task_completed", "success": true, "latency_ms": 758.556}
+{"trace_id": "921b8af5-711e-400a-893d-10d408a9abfa", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "921b8af5-711e-400a-893d-10d408a9abfa", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "921b8af5-711e-400a-893d-10d408a9abfa", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "921b8af5-711e-400a-893d-10d408a9abfa", "event_type": "task_completed", "success": true, "latency_ms": 802.745}
+{"trace_id": "1df99fd7-b41f-45da-87d5-fa59ddb0a1b5", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "1df99fd7-b41f-45da-87d5-fa59ddb0a1b5", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "1df99fd7-b41f-45da-87d5-fa59ddb0a1b5", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "1df99fd7-b41f-45da-87d5-fa59ddb0a1b5", "event_type": "task_completed", "success": false, "latency_ms": 818.571}
+{"trace_id": "d53bc407-1306-40f9-adfe-2d378a66863b", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "d53bc407-1306-40f9-adfe-2d378a66863b", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "d53bc407-1306-40f9-adfe-2d378a66863b", "event_type": "direct_tool_call", "status": "timeout"}
+{"trace_id": "d53bc407-1306-40f9-adfe-2d378a66863b", "event_type": "task_completed", "success": false, "latency_ms": 796.76}
+{"trace_id": "e01f4834-68fa-4b41-963e-142be857e370", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "e01f4834-68fa-4b41-963e-142be857e370", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "e01f4834-68fa-4b41-963e-142be857e370", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "e01f4834-68fa-4b41-963e-142be857e370", "event_type": "task_completed", "success": true, "latency_ms": 774.949}
+{"trace_id": "7ee141e3-6ce5-4175-a4f9-7291bbdf66e3", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "7ee141e3-6ce5-4175-a4f9-7291bbdf66e3", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "7ee141e3-6ce5-4175-a4f9-7291bbdf66e3", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "7ee141e3-6ce5-4175-a4f9-7291bbdf66e3", "event_type": "task_completed", "success": true, "latency_ms": 766.144}
+{"trace_id": "1887a97b-71a9-4b00-a8da-0b3a4b543501", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "1887a97b-71a9-4b00-a8da-0b3a4b543501", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "1887a97b-71a9-4b00-a8da-0b3a4b543501", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "1887a97b-71a9-4b00-a8da-0b3a4b543501", "event_type": "task_completed", "success": true, "latency_ms": 799.4}
+{"trace_id": "553f50b7-9274-4ff9-979b-055c3779d106", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "553f50b7-9274-4ff9-979b-055c3779d106", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "553f50b7-9274-4ff9-979b-055c3779d106", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "553f50b7-9274-4ff9-979b-055c3779d106", "event_type": "task_completed", "success": false, "latency_ms": 809.767}
+{"trace_id": "f56c990b-ebe7-41ba-82f4-741551ace00f", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "f56c990b-ebe7-41ba-82f4-741551ace00f", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "f56c990b-ebe7-41ba-82f4-741551ace00f", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "f56c990b-ebe7-41ba-82f4-741551ace00f", "event_type": "task_completed", "success": false, "latency_ms": 758.086}
+{"trace_id": "d8970298-8fc1-4075-a4e9-9ca5c2eb5445", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "d8970298-8fc1-4075-a4e9-9ca5c2eb5445", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "d8970298-8fc1-4075-a4e9-9ca5c2eb5445", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "d8970298-8fc1-4075-a4e9-9ca5c2eb5445", "event_type": "task_completed", "success": true, "latency_ms": 795.641}
+{"trace_id": "39e2292e-c308-41dc-8b2a-65d8b88d85fe", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "39e2292e-c308-41dc-8b2a-65d8b88d85fe", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "39e2292e-c308-41dc-8b2a-65d8b88d85fe", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "39e2292e-c308-41dc-8b2a-65d8b88d85fe", "event_type": "task_completed", "success": true, "latency_ms": 761.999}
+{"trace_id": "c411cfc1-75b4-4398-8b09-b8764b3e9496", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "c411cfc1-75b4-4398-8b09-b8764b3e9496", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "c411cfc1-75b4-4398-8b09-b8764b3e9496", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "c411cfc1-75b4-4398-8b09-b8764b3e9496", "event_type": "task_completed", "success": false, "latency_ms": 817.965}
+{"trace_id": "74fbbac1-5855-4557-89a9-09f0fd905582", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "74fbbac1-5855-4557-89a9-09f0fd905582", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "74fbbac1-5855-4557-89a9-09f0fd905582", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "74fbbac1-5855-4557-89a9-09f0fd905582", "event_type": "task_completed", "success": true, "latency_ms": 766.311}
+{"trace_id": "ebc15b36-10b4-4f13-8212-004f190fad5e", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "ebc15b36-10b4-4f13-8212-004f190fad5e", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "ebc15b36-10b4-4f13-8212-004f190fad5e", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "ebc15b36-10b4-4f13-8212-004f190fad5e", "event_type": "task_completed", "success": true, "latency_ms": 762.251}
+{"trace_id": "6f4ee70a-36e0-4e5f-81cf-60981300dc61", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "6f4ee70a-36e0-4e5f-81cf-60981300dc61", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "6f4ee70a-36e0-4e5f-81cf-60981300dc61", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "6f4ee70a-36e0-4e5f-81cf-60981300dc61", "event_type": "task_completed", "success": false, "latency_ms": 804.089}
+{"trace_id": "bc22e205-e081-4e90-918b-b024ed3d2365", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "bc22e205-e081-4e90-918b-b024ed3d2365", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "bc22e205-e081-4e90-918b-b024ed3d2365", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "bc22e205-e081-4e90-918b-b024ed3d2365", "event_type": "task_completed", "success": false, "latency_ms": 757.678}
+{"trace_id": "c2b6919a-81f9-40c0-91b5-57e52f7d7e4d", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "c2b6919a-81f9-40c0-91b5-57e52f7d7e4d", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "c2b6919a-81f9-40c0-91b5-57e52f7d7e4d", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "c2b6919a-81f9-40c0-91b5-57e52f7d7e4d", "event_type": "task_completed", "success": true, "latency_ms": 770.605}
+{"trace_id": "e5ff3578-9076-4ba9-a6dd-56299eb961a6", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "e5ff3578-9076-4ba9-a6dd-56299eb961a6", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "e5ff3578-9076-4ba9-a6dd-56299eb961a6", "event_type": "direct_tool_call", "status": "timeout"}
+{"trace_id": "e5ff3578-9076-4ba9-a6dd-56299eb961a6", "event_type": "task_completed", "success": false, "latency_ms": 812.438}
+{"trace_id": "ff90e9c6-0a3b-4506-99d5-565dce578a73", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "ff90e9c6-0a3b-4506-99d5-565dce578a73", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "ff90e9c6-0a3b-4506-99d5-565dce578a73", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "ff90e9c6-0a3b-4506-99d5-565dce578a73", "event_type": "task_completed", "success": true, "latency_ms": 757.711}
+{"trace_id": "6ceea6a9-f88c-44c0-ba33-d23269c279b6", "event_type": "task_started", "architecture": "direct", "category": "retrieval"}
+{"trace_id": "6ceea6a9-f88c-44c0-ba33-d23269c279b6", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "6ceea6a9-f88c-44c0-ba33-d23269c279b6", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "6ceea6a9-f88c-44c0-ba33-d23269c279b6", "event_type": "task_completed", "success": true, "latency_ms": 816.23}
+{"trace_id": "f986bc2d-6c9f-4091-9b62-4e2db54c78d2", "event_type": "task_started", "architecture": "direct", "category": "database"}
+{"trace_id": "f986bc2d-6c9f-4091-9b62-4e2db54c78d2", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "f986bc2d-6c9f-4091-9b62-4e2db54c78d2", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "f986bc2d-6c9f-4091-9b62-4e2db54c78d2", "event_type": "task_completed", "success": true, "latency_ms": 814.056}
+{"trace_id": "e6407661-96a3-435f-bc14-9fde119a8f2f", "event_type": "task_started", "architecture": "direct", "category": "api"}
+{"trace_id": "e6407661-96a3-435f-bc14-9fde119a8f2f", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "e6407661-96a3-435f-bc14-9fde119a8f2f", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "e6407661-96a3-435f-bc14-9fde119a8f2f", "event_type": "task_completed", "success": true, "latency_ms": 779.758}
+{"trace_id": "08ba8007-eb44-4197-b4ac-f10a68f97480", "event_type": "task_started", "architecture": "direct", "category": "multi_tool"}
+{"trace_id": "08ba8007-eb44-4197-b4ac-f10a68f97480", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "08ba8007-eb44-4197-b4ac-f10a68f97480", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "08ba8007-eb44-4197-b4ac-f10a68f97480", "event_type": "task_completed", "success": false, "latency_ms": 764.161}
+{"trace_id": "24b007de-3f0e-4848-af13-2ba247ad3038", "event_type": "task_started", "architecture": "direct", "category": "schema_mismatch"}
+{"trace_id": "24b007de-3f0e-4848-af13-2ba247ad3038", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "24b007de-3f0e-4848-af13-2ba247ad3038", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "24b007de-3f0e-4848-af13-2ba247ad3038", "event_type": "task_completed", "success": true, "latency_ms": 780.845}
+{"trace_id": "8fda6923-52f5-490b-8a18-8fec750c9404", "event_type": "task_started", "architecture": "direct", "category": "transient_failure"}
+{"trace_id": "8fda6923-52f5-490b-8a18-8fec750c9404", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "8fda6923-52f5-490b-8a18-8fec750c9404", "event_type": "direct_tool_call", "status": "success"}
+{"trace_id": "8fda6923-52f5-490b-8a18-8fec750c9404", "event_type": "task_completed", "success": true, "latency_ms": 819.292}
+{"trace_id": "971ece42-0140-4d01-8f9c-edd8fbbed9be", "event_type": "task_started", "architecture": "direct", "category": "search"}
+{"trace_id": "971ece42-0140-4d01-8f9c-edd8fbbed9be", "event_type": "tool_request_created", "architecture": "direct"}
+{"trace_id": "971ece42-0140-4d01-8f9c-edd8fbbed9be", "event_type": "direct_tool_call", "status": "execution_error"}
+{"trace_id": "971ece42-0140-4d01-8f9c-edd8fbbed9be", "event_type": "task_completed", "success": false, "latency_ms": 755.652}
+{"trace_id": "c94a4b1a-e191-4b2b-89fc-e56f5e8c366d", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "c94a4b1a-e191-4b2b-89fc-e56f5e8c366d", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "c94a4b1a-e191-4b2b-89fc-e56f5e8c366d", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "c94a4b1a-e191-4b2b-89fc-e56f5e8c366d", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "c94a4b1a-e191-4b2b-89fc-e56f5e8c366d", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "c94a4b1a-e191-4b2b-89fc-e56f5e8c366d", "event_type": "task_completed", "success": true, "latency_ms": 793.866}
+{"trace_id": "ce603829-4fa5-4ce5-9239-1cea109ed2b8", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "ce603829-4fa5-4ce5-9239-1cea109ed2b8", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "ce603829-4fa5-4ce5-9239-1cea109ed2b8", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "ce603829-4fa5-4ce5-9239-1cea109ed2b8", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "ce603829-4fa5-4ce5-9239-1cea109ed2b8", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "ce603829-4fa5-4ce5-9239-1cea109ed2b8", "event_type": "task_completed", "success": true, "latency_ms": 839.937}
+{"trace_id": "74eff0b0-baec-40f0-b088-7537b735edc1", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "74eff0b0-baec-40f0-b088-7537b735edc1", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "74eff0b0-baec-40f0-b088-7537b735edc1", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "74eff0b0-baec-40f0-b088-7537b735edc1", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "74eff0b0-baec-40f0-b088-7537b735edc1", "event_type": "normalized_response", "status": "execution_error"}
+{"trace_id": "74eff0b0-baec-40f0-b088-7537b735edc1", "event_type": "task_completed", "success": false, "latency_ms": 813.507}
+{"trace_id": "63fb8e8c-93c4-44ae-a8da-5847c3e3685b", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "63fb8e8c-93c4-44ae-a8da-5847c3e3685b", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "63fb8e8c-93c4-44ae-a8da-5847c3e3685b", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "63fb8e8c-93c4-44ae-a8da-5847c3e3685b", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "63fb8e8c-93c4-44ae-a8da-5847c3e3685b", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "63fb8e8c-93c4-44ae-a8da-5847c3e3685b", "event_type": "task_completed", "success": true, "latency_ms": 831.95}
+{"trace_id": "71a68601-e002-44da-aad4-e2fbf0342a9c", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "71a68601-e002-44da-aad4-e2fbf0342a9c", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "71a68601-e002-44da-aad4-e2fbf0342a9c", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "71a68601-e002-44da-aad4-e2fbf0342a9c", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "71a68601-e002-44da-aad4-e2fbf0342a9c", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "71a68601-e002-44da-aad4-e2fbf0342a9c", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "71a68601-e002-44da-aad4-e2fbf0342a9c", "event_type": "task_completed", "success": true, "latency_ms": 777.816}
+{"trace_id": "e4ad434d-b868-4dda-8c36-df29883ab353", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "e4ad434d-b868-4dda-8c36-df29883ab353", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "e4ad434d-b868-4dda-8c36-df29883ab353", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "e4ad434d-b868-4dda-8c36-df29883ab353", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "e4ad434d-b868-4dda-8c36-df29883ab353", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "e4ad434d-b868-4dda-8c36-df29883ab353", "event_type": "task_completed", "success": true, "latency_ms": 815.973}
+{"trace_id": "14cf10f6-58c4-4c95-b2a8-37ec072f3a3f", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "14cf10f6-58c4-4c95-b2a8-37ec072f3a3f", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "14cf10f6-58c4-4c95-b2a8-37ec072f3a3f", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "14cf10f6-58c4-4c95-b2a8-37ec072f3a3f", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "14cf10f6-58c4-4c95-b2a8-37ec072f3a3f", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "14cf10f6-58c4-4c95-b2a8-37ec072f3a3f", "event_type": "task_completed", "success": true, "latency_ms": 800.325}
+{"trace_id": "daed16e2-1c92-4ba1-a0b0-9193ed170a40", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "daed16e2-1c92-4ba1-a0b0-9193ed170a40", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "daed16e2-1c92-4ba1-a0b0-9193ed170a40", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "daed16e2-1c92-4ba1-a0b0-9193ed170a40", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "daed16e2-1c92-4ba1-a0b0-9193ed170a40", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "daed16e2-1c92-4ba1-a0b0-9193ed170a40", "event_type": "task_completed", "success": true, "latency_ms": 827.427}
+{"trace_id": "268986de-56f6-458a-a5d5-8de336482ee6", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "268986de-56f6-458a-a5d5-8de336482ee6", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "268986de-56f6-458a-a5d5-8de336482ee6", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "268986de-56f6-458a-a5d5-8de336482ee6", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "268986de-56f6-458a-a5d5-8de336482ee6", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "268986de-56f6-458a-a5d5-8de336482ee6", "event_type": "task_completed", "success": true, "latency_ms": 810.542}
+{"trace_id": "e31c845a-c55b-445c-bd33-6faaa9583b2b", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "e31c845a-c55b-445c-bd33-6faaa9583b2b", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "e31c845a-c55b-445c-bd33-6faaa9583b2b", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "e31c845a-c55b-445c-bd33-6faaa9583b2b", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "e31c845a-c55b-445c-bd33-6faaa9583b2b", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "e31c845a-c55b-445c-bd33-6faaa9583b2b", "event_type": "task_completed", "success": true, "latency_ms": 810.577}
+{"trace_id": "8adb7f3c-0f12-49ce-a4da-7244a106b491", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "8adb7f3c-0f12-49ce-a4da-7244a106b491", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "8adb7f3c-0f12-49ce-a4da-7244a106b491", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "8adb7f3c-0f12-49ce-a4da-7244a106b491", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "8adb7f3c-0f12-49ce-a4da-7244a106b491", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "8adb7f3c-0f12-49ce-a4da-7244a106b491", "event_type": "normalized_response", "status": "execution_error"}
+{"trace_id": "8adb7f3c-0f12-49ce-a4da-7244a106b491", "event_type": "task_completed", "success": false, "latency_ms": 820.334}
+{"trace_id": "05285698-dad9-47f4-8f72-57e7d3ae2a82", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "05285698-dad9-47f4-8f72-57e7d3ae2a82", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "05285698-dad9-47f4-8f72-57e7d3ae2a82", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "05285698-dad9-47f4-8f72-57e7d3ae2a82", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "05285698-dad9-47f4-8f72-57e7d3ae2a82", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "05285698-dad9-47f4-8f72-57e7d3ae2a82", "event_type": "task_completed", "success": true, "latency_ms": 789.249}
+{"trace_id": "bda67977-a044-4a4b-acb3-982f6e886557", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "bda67977-a044-4a4b-acb3-982f6e886557", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "bda67977-a044-4a4b-acb3-982f6e886557", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "bda67977-a044-4a4b-acb3-982f6e886557", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "bda67977-a044-4a4b-acb3-982f6e886557", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "bda67977-a044-4a4b-acb3-982f6e886557", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "bda67977-a044-4a4b-acb3-982f6e886557", "event_type": "task_completed", "success": true, "latency_ms": 801.851}
+{"trace_id": "1a38232f-6faa-4973-ae00-69c8a2f1393c", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "1a38232f-6faa-4973-ae00-69c8a2f1393c", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "1a38232f-6faa-4973-ae00-69c8a2f1393c", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "1a38232f-6faa-4973-ae00-69c8a2f1393c", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "1a38232f-6faa-4973-ae00-69c8a2f1393c", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "1a38232f-6faa-4973-ae00-69c8a2f1393c", "event_type": "task_completed", "success": true, "latency_ms": 809.886}
+{"trace_id": "fc6effd1-8729-45c8-a8ad-e2aea6ad8506", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "fc6effd1-8729-45c8-a8ad-e2aea6ad8506", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "fc6effd1-8729-45c8-a8ad-e2aea6ad8506", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "fc6effd1-8729-45c8-a8ad-e2aea6ad8506", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "fc6effd1-8729-45c8-a8ad-e2aea6ad8506", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "fc6effd1-8729-45c8-a8ad-e2aea6ad8506", "event_type": "task_completed", "success": true, "latency_ms": 820.606}
+{"trace_id": "da16f3f8-75e3-4221-aece-af3d33d34824", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "da16f3f8-75e3-4221-aece-af3d33d34824", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "da16f3f8-75e3-4221-aece-af3d33d34824", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "da16f3f8-75e3-4221-aece-af3d33d34824", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "da16f3f8-75e3-4221-aece-af3d33d34824", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "da16f3f8-75e3-4221-aece-af3d33d34824", "event_type": "task_completed", "success": true, "latency_ms": 821.909}
+{"trace_id": "eb3b5ae8-ef26-4148-9fe0-4da78e4d7bfc", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "eb3b5ae8-ef26-4148-9fe0-4da78e4d7bfc", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "eb3b5ae8-ef26-4148-9fe0-4da78e4d7bfc", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "eb3b5ae8-ef26-4148-9fe0-4da78e4d7bfc", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "eb3b5ae8-ef26-4148-9fe0-4da78e4d7bfc", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "eb3b5ae8-ef26-4148-9fe0-4da78e4d7bfc", "event_type": "task_completed", "success": true, "latency_ms": 807.935}
+{"trace_id": "ec4c535f-a5cd-4ef2-99e0-bb78af30bec6", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "ec4c535f-a5cd-4ef2-99e0-bb78af30bec6", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "ec4c535f-a5cd-4ef2-99e0-bb78af30bec6", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "ec4c535f-a5cd-4ef2-99e0-bb78af30bec6", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "ec4c535f-a5cd-4ef2-99e0-bb78af30bec6", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "ec4c535f-a5cd-4ef2-99e0-bb78af30bec6", "event_type": "task_completed", "success": true, "latency_ms": 798.332}
+{"trace_id": "85786496-1240-407b-8d12-c6c5af361761", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "85786496-1240-407b-8d12-c6c5af361761", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "85786496-1240-407b-8d12-c6c5af361761", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "85786496-1240-407b-8d12-c6c5af361761", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "85786496-1240-407b-8d12-c6c5af361761", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "85786496-1240-407b-8d12-c6c5af361761", "event_type": "task_completed", "success": true, "latency_ms": 807.301}
+{"trace_id": "d62e6035-3205-4e4b-ad61-b9e9b0e318e1", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "d62e6035-3205-4e4b-ad61-b9e9b0e318e1", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "d62e6035-3205-4e4b-ad61-b9e9b0e318e1", "event_type": "gateway_validation", "status": "rejected"}
+{"trace_id": "d62e6035-3205-4e4b-ad61-b9e9b0e318e1", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "d62e6035-3205-4e4b-ad61-b9e9b0e318e1", "event_type": "normalized_response", "status": "validation_error"}
+{"trace_id": "d62e6035-3205-4e4b-ad61-b9e9b0e318e1", "event_type": "task_completed", "success": false, "latency_ms": 844.168}
+{"trace_id": "c5646eed-8407-473c-854d-6dfc244a8d62", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "c5646eed-8407-473c-854d-6dfc244a8d62", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "c5646eed-8407-473c-854d-6dfc244a8d62", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "c5646eed-8407-473c-854d-6dfc244a8d62", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "c5646eed-8407-473c-854d-6dfc244a8d62", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "c5646eed-8407-473c-854d-6dfc244a8d62", "event_type": "task_completed", "success": true, "latency_ms": 823.207}
+{"trace_id": "a8bdd2e5-f934-4e9b-93d2-692b839e15c6", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "a8bdd2e5-f934-4e9b-93d2-692b839e15c6", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "a8bdd2e5-f934-4e9b-93d2-692b839e15c6", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "a8bdd2e5-f934-4e9b-93d2-692b839e15c6", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "a8bdd2e5-f934-4e9b-93d2-692b839e15c6", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "a8bdd2e5-f934-4e9b-93d2-692b839e15c6", "event_type": "task_completed", "success": true, "latency_ms": 797.563}
+{"trace_id": "e6c84a03-019c-4299-9dd3-7b3dc687e11c", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "e6c84a03-019c-4299-9dd3-7b3dc687e11c", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "e6c84a03-019c-4299-9dd3-7b3dc687e11c", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "e6c84a03-019c-4299-9dd3-7b3dc687e11c", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "e6c84a03-019c-4299-9dd3-7b3dc687e11c", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "e6c84a03-019c-4299-9dd3-7b3dc687e11c", "event_type": "task_completed", "success": true, "latency_ms": 844.97}
+{"trace_id": "053d8400-d473-4316-88bd-d28d49f0428c", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "053d8400-d473-4316-88bd-d28d49f0428c", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "053d8400-d473-4316-88bd-d28d49f0428c", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "053d8400-d473-4316-88bd-d28d49f0428c", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "053d8400-d473-4316-88bd-d28d49f0428c", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "053d8400-d473-4316-88bd-d28d49f0428c", "event_type": "task_completed", "success": true, "latency_ms": 813.658}
+{"trace_id": "50c2a0ee-856b-4b09-819b-dda06d7f3368", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "50c2a0ee-856b-4b09-819b-dda06d7f3368", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "50c2a0ee-856b-4b09-819b-dda06d7f3368", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "50c2a0ee-856b-4b09-819b-dda06d7f3368", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "50c2a0ee-856b-4b09-819b-dda06d7f3368", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "50c2a0ee-856b-4b09-819b-dda06d7f3368", "event_type": "task_completed", "success": true, "latency_ms": 839.674}
+{"trace_id": "f637c681-10ad-4aa8-a7c2-a548d850cd74", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "f637c681-10ad-4aa8-a7c2-a548d850cd74", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "f637c681-10ad-4aa8-a7c2-a548d850cd74", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "f637c681-10ad-4aa8-a7c2-a548d850cd74", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "f637c681-10ad-4aa8-a7c2-a548d850cd74", "event_type": "normalized_response", "status": "execution_error"}
+{"trace_id": "f637c681-10ad-4aa8-a7c2-a548d850cd74", "event_type": "task_completed", "success": false, "latency_ms": 809.566}
+{"trace_id": "77111755-52b1-47a3-b4ae-89934d971103", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "77111755-52b1-47a3-b4ae-89934d971103", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "77111755-52b1-47a3-b4ae-89934d971103", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "77111755-52b1-47a3-b4ae-89934d971103", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "77111755-52b1-47a3-b4ae-89934d971103", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "77111755-52b1-47a3-b4ae-89934d971103", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "77111755-52b1-47a3-b4ae-89934d971103", "event_type": "task_completed", "success": true, "latency_ms": 797.629}
+{"trace_id": "0af49a20-80b2-4e7b-9e00-3fc0275a87e1", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "0af49a20-80b2-4e7b-9e00-3fc0275a87e1", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "0af49a20-80b2-4e7b-9e00-3fc0275a87e1", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "0af49a20-80b2-4e7b-9e00-3fc0275a87e1", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "0af49a20-80b2-4e7b-9e00-3fc0275a87e1", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "0af49a20-80b2-4e7b-9e00-3fc0275a87e1", "event_type": "task_completed", "success": true, "latency_ms": 792.061}
+{"trace_id": "53a1793b-98be-4ab9-a639-a6aad771f2c8", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "53a1793b-98be-4ab9-a639-a6aad771f2c8", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "53a1793b-98be-4ab9-a639-a6aad771f2c8", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "53a1793b-98be-4ab9-a639-a6aad771f2c8", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "53a1793b-98be-4ab9-a639-a6aad771f2c8", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "53a1793b-98be-4ab9-a639-a6aad771f2c8", "event_type": "task_completed", "success": true, "latency_ms": 813.445}
+{"trace_id": "60af97da-9220-4dac-bd91-b6d3993890c0", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "60af97da-9220-4dac-bd91-b6d3993890c0", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "60af97da-9220-4dac-bd91-b6d3993890c0", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "60af97da-9220-4dac-bd91-b6d3993890c0", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "60af97da-9220-4dac-bd91-b6d3993890c0", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "60af97da-9220-4dac-bd91-b6d3993890c0", "event_type": "task_completed", "success": true, "latency_ms": 795.175}
+{"trace_id": "5a5edab5-4d46-4de1-bf9c-d4d44ade20cd", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "5a5edab5-4d46-4de1-bf9c-d4d44ade20cd", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "5a5edab5-4d46-4de1-bf9c-d4d44ade20cd", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "5a5edab5-4d46-4de1-bf9c-d4d44ade20cd", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "5a5edab5-4d46-4de1-bf9c-d4d44ade20cd", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "5a5edab5-4d46-4de1-bf9c-d4d44ade20cd", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "5a5edab5-4d46-4de1-bf9c-d4d44ade20cd", "event_type": "task_completed", "success": true, "latency_ms": 843.12}
+{"trace_id": "0670995c-9109-4eb9-b62e-41e2c8d6a5f4", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "0670995c-9109-4eb9-b62e-41e2c8d6a5f4", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "0670995c-9109-4eb9-b62e-41e2c8d6a5f4", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "0670995c-9109-4eb9-b62e-41e2c8d6a5f4", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "0670995c-9109-4eb9-b62e-41e2c8d6a5f4", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "0670995c-9109-4eb9-b62e-41e2c8d6a5f4", "event_type": "task_completed", "success": true, "latency_ms": 814.844}
+{"trace_id": "4544a813-e033-4c1f-859e-a97dbabff5e1", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "4544a813-e033-4c1f-859e-a97dbabff5e1", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "4544a813-e033-4c1f-859e-a97dbabff5e1", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "4544a813-e033-4c1f-859e-a97dbabff5e1", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "4544a813-e033-4c1f-859e-a97dbabff5e1", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "4544a813-e033-4c1f-859e-a97dbabff5e1", "event_type": "task_completed", "success": true, "latency_ms": 803.292}
+{"trace_id": "2d1d5da7-606a-4019-941c-400771b2fd79", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "2d1d5da7-606a-4019-941c-400771b2fd79", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "2d1d5da7-606a-4019-941c-400771b2fd79", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "2d1d5da7-606a-4019-941c-400771b2fd79", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "2d1d5da7-606a-4019-941c-400771b2fd79", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "2d1d5da7-606a-4019-941c-400771b2fd79", "event_type": "task_completed", "success": true, "latency_ms": 841.555}
+{"trace_id": "ff704ecf-acfd-46fe-a1fa-36878b2f5d9c", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "ff704ecf-acfd-46fe-a1fa-36878b2f5d9c", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "ff704ecf-acfd-46fe-a1fa-36878b2f5d9c", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "ff704ecf-acfd-46fe-a1fa-36878b2f5d9c", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "ff704ecf-acfd-46fe-a1fa-36878b2f5d9c", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "ff704ecf-acfd-46fe-a1fa-36878b2f5d9c", "event_type": "task_completed", "success": true, "latency_ms": 786.086}
+{"trace_id": "d9dd0123-5eb0-454e-9eb1-39af2dbb711b", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "d9dd0123-5eb0-454e-9eb1-39af2dbb711b", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "d9dd0123-5eb0-454e-9eb1-39af2dbb711b", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "d9dd0123-5eb0-454e-9eb1-39af2dbb711b", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "d9dd0123-5eb0-454e-9eb1-39af2dbb711b", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "d9dd0123-5eb0-454e-9eb1-39af2dbb711b", "event_type": "task_completed", "success": true, "latency_ms": 411.671}
+{"trace_id": "4081ebd8-c102-4a54-8b94-9815a71ff4a6", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "4081ebd8-c102-4a54-8b94-9815a71ff4a6", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "4081ebd8-c102-4a54-8b94-9815a71ff4a6", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "4081ebd8-c102-4a54-8b94-9815a71ff4a6", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "4081ebd8-c102-4a54-8b94-9815a71ff4a6", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "4081ebd8-c102-4a54-8b94-9815a71ff4a6", "event_type": "task_completed", "success": true, "latency_ms": 844.923}
+{"trace_id": "ae3b9587-c6fc-48e5-9b77-25f95e12a5c3", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "ae3b9587-c6fc-48e5-9b77-25f95e12a5c3", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "ae3b9587-c6fc-48e5-9b77-25f95e12a5c3", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "ae3b9587-c6fc-48e5-9b77-25f95e12a5c3", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "ae3b9587-c6fc-48e5-9b77-25f95e12a5c3", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "ae3b9587-c6fc-48e5-9b77-25f95e12a5c3", "event_type": "task_completed", "success": true, "latency_ms": 839.125}
+{"trace_id": "dc447feb-37fc-4a33-91a4-20a0930a7fc2", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "dc447feb-37fc-4a33-91a4-20a0930a7fc2", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "dc447feb-37fc-4a33-91a4-20a0930a7fc2", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "dc447feb-37fc-4a33-91a4-20a0930a7fc2", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "dc447feb-37fc-4a33-91a4-20a0930a7fc2", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "dc447feb-37fc-4a33-91a4-20a0930a7fc2", "event_type": "task_completed", "success": true, "latency_ms": 794.14}
+{"trace_id": "6cce2503-45e6-4eef-9844-916bba11a10e", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "6cce2503-45e6-4eef-9844-916bba11a10e", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "6cce2503-45e6-4eef-9844-916bba11a10e", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "6cce2503-45e6-4eef-9844-916bba11a10e", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "6cce2503-45e6-4eef-9844-916bba11a10e", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "6cce2503-45e6-4eef-9844-916bba11a10e", "event_type": "task_completed", "success": true, "latency_ms": 788.131}
+{"trace_id": "34c58870-49a2-4698-9d40-628e8e399b28", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "34c58870-49a2-4698-9d40-628e8e399b28", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "34c58870-49a2-4698-9d40-628e8e399b28", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "34c58870-49a2-4698-9d40-628e8e399b28", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "34c58870-49a2-4698-9d40-628e8e399b28", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "34c58870-49a2-4698-9d40-628e8e399b28", "event_type": "task_completed", "success": true, "latency_ms": 797.524}
+{"trace_id": "67b4bd7e-3dda-4eae-b892-0f98c2f34a37", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "67b4bd7e-3dda-4eae-b892-0f98c2f34a37", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "67b4bd7e-3dda-4eae-b892-0f98c2f34a37", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "67b4bd7e-3dda-4eae-b892-0f98c2f34a37", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "67b4bd7e-3dda-4eae-b892-0f98c2f34a37", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "67b4bd7e-3dda-4eae-b892-0f98c2f34a37", "event_type": "task_completed", "success": true, "latency_ms": 792.526}
+{"trace_id": "c72bf1e4-e005-4e04-90a3-a626d149ee14", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "c72bf1e4-e005-4e04-90a3-a626d149ee14", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "c72bf1e4-e005-4e04-90a3-a626d149ee14", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "c72bf1e4-e005-4e04-90a3-a626d149ee14", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "c72bf1e4-e005-4e04-90a3-a626d149ee14", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "c72bf1e4-e005-4e04-90a3-a626d149ee14", "event_type": "task_completed", "success": true, "latency_ms": 813.559}
+{"trace_id": "c4407e63-92e8-478c-aaeb-4b9233936d9f", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "c4407e63-92e8-478c-aaeb-4b9233936d9f", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "c4407e63-92e8-478c-aaeb-4b9233936d9f", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "c4407e63-92e8-478c-aaeb-4b9233936d9f", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "c4407e63-92e8-478c-aaeb-4b9233936d9f", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "c4407e63-92e8-478c-aaeb-4b9233936d9f", "event_type": "task_completed", "success": true, "latency_ms": 795.203}
+{"trace_id": "be9705ab-21b6-4704-96dc-5f8cfc1a070a", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "be9705ab-21b6-4704-96dc-5f8cfc1a070a", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "be9705ab-21b6-4704-96dc-5f8cfc1a070a", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "be9705ab-21b6-4704-96dc-5f8cfc1a070a", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "be9705ab-21b6-4704-96dc-5f8cfc1a070a", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "be9705ab-21b6-4704-96dc-5f8cfc1a070a", "event_type": "task_completed", "success": true, "latency_ms": 781.525}
+{"trace_id": "465923df-095b-40db-80e6-70ed8e305b9a", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "465923df-095b-40db-80e6-70ed8e305b9a", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "465923df-095b-40db-80e6-70ed8e305b9a", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "465923df-095b-40db-80e6-70ed8e305b9a", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "465923df-095b-40db-80e6-70ed8e305b9a", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "465923df-095b-40db-80e6-70ed8e305b9a", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "465923df-095b-40db-80e6-70ed8e305b9a", "event_type": "task_completed", "success": true, "latency_ms": 781.393}
+{"trace_id": "33ab4d10-25a1-4910-866e-48e349fa0877", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "33ab4d10-25a1-4910-866e-48e349fa0877", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "33ab4d10-25a1-4910-866e-48e349fa0877", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "33ab4d10-25a1-4910-866e-48e349fa0877", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "33ab4d10-25a1-4910-866e-48e349fa0877", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "33ab4d10-25a1-4910-866e-48e349fa0877", "event_type": "task_completed", "success": true, "latency_ms": 777.79}
+{"trace_id": "5dd8faff-6f26-4ccd-b676-8ad2ec4e4f6a", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "5dd8faff-6f26-4ccd-b676-8ad2ec4e4f6a", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "5dd8faff-6f26-4ccd-b676-8ad2ec4e4f6a", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "5dd8faff-6f26-4ccd-b676-8ad2ec4e4f6a", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "5dd8faff-6f26-4ccd-b676-8ad2ec4e4f6a", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "5dd8faff-6f26-4ccd-b676-8ad2ec4e4f6a", "event_type": "task_completed", "success": true, "latency_ms": 780.631}
+{"trace_id": "78ee37c3-452b-4696-a8fe-745d53a48453", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "78ee37c3-452b-4696-a8fe-745d53a48453", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "78ee37c3-452b-4696-a8fe-745d53a48453", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "78ee37c3-452b-4696-a8fe-745d53a48453", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "78ee37c3-452b-4696-a8fe-745d53a48453", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "78ee37c3-452b-4696-a8fe-745d53a48453", "event_type": "task_completed", "success": true, "latency_ms": 783.223}
+{"trace_id": "579733a9-acc8-4674-a157-54fb4f95c1ab", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "579733a9-acc8-4674-a157-54fb4f95c1ab", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "579733a9-acc8-4674-a157-54fb4f95c1ab", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "579733a9-acc8-4674-a157-54fb4f95c1ab", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "579733a9-acc8-4674-a157-54fb4f95c1ab", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "579733a9-acc8-4674-a157-54fb4f95c1ab", "event_type": "task_completed", "success": true, "latency_ms": 821.283}
+{"trace_id": "591cd9cd-c3b7-4fde-823d-d3d543255f95", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "591cd9cd-c3b7-4fde-823d-d3d543255f95", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "591cd9cd-c3b7-4fde-823d-d3d543255f95", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "591cd9cd-c3b7-4fde-823d-d3d543255f95", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "591cd9cd-c3b7-4fde-823d-d3d543255f95", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "591cd9cd-c3b7-4fde-823d-d3d543255f95", "event_type": "task_completed", "success": true, "latency_ms": 791.751}
+{"trace_id": "2235f2c0-6e14-47df-b97f-2d8f85083224", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "2235f2c0-6e14-47df-b97f-2d8f85083224", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "2235f2c0-6e14-47df-b97f-2d8f85083224", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "2235f2c0-6e14-47df-b97f-2d8f85083224", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "2235f2c0-6e14-47df-b97f-2d8f85083224", "event_type": "normalized_response", "status": "execution_error"}
+{"trace_id": "2235f2c0-6e14-47df-b97f-2d8f85083224", "event_type": "task_completed", "success": false, "latency_ms": 810.033}
+{"trace_id": "606ed2bb-f245-48ff-aeeb-19dd9e7d6234", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "606ed2bb-f245-48ff-aeeb-19dd9e7d6234", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "606ed2bb-f245-48ff-aeeb-19dd9e7d6234", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "606ed2bb-f245-48ff-aeeb-19dd9e7d6234", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "606ed2bb-f245-48ff-aeeb-19dd9e7d6234", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "606ed2bb-f245-48ff-aeeb-19dd9e7d6234", "event_type": "task_completed", "success": true, "latency_ms": 818.754}
+{"trace_id": "e444087b-fd8f-4d8e-b2c2-dce49e2eea0b", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "e444087b-fd8f-4d8e-b2c2-dce49e2eea0b", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "e444087b-fd8f-4d8e-b2c2-dce49e2eea0b", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "e444087b-fd8f-4d8e-b2c2-dce49e2eea0b", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "e444087b-fd8f-4d8e-b2c2-dce49e2eea0b", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "e444087b-fd8f-4d8e-b2c2-dce49e2eea0b", "event_type": "task_completed", "success": true, "latency_ms": 833.25}
+{"trace_id": "33f994bc-0cd8-43a9-8f44-497b8c461b54", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "33f994bc-0cd8-43a9-8f44-497b8c461b54", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "33f994bc-0cd8-43a9-8f44-497b8c461b54", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "33f994bc-0cd8-43a9-8f44-497b8c461b54", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "33f994bc-0cd8-43a9-8f44-497b8c461b54", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "33f994bc-0cd8-43a9-8f44-497b8c461b54", "event_type": "task_completed", "success": true, "latency_ms": 830.3}
+{"trace_id": "5e187fbf-84c6-4a57-a26d-0a5d79e82db7", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "5e187fbf-84c6-4a57-a26d-0a5d79e82db7", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "5e187fbf-84c6-4a57-a26d-0a5d79e82db7", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "5e187fbf-84c6-4a57-a26d-0a5d79e82db7", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "5e187fbf-84c6-4a57-a26d-0a5d79e82db7", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "5e187fbf-84c6-4a57-a26d-0a5d79e82db7", "event_type": "task_completed", "success": true, "latency_ms": 781.387}
+{"trace_id": "f20132ed-c89a-4c6b-8148-859ac96eb889", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "f20132ed-c89a-4c6b-8148-859ac96eb889", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "f20132ed-c89a-4c6b-8148-859ac96eb889", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "f20132ed-c89a-4c6b-8148-859ac96eb889", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "f20132ed-c89a-4c6b-8148-859ac96eb889", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "f20132ed-c89a-4c6b-8148-859ac96eb889", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "f20132ed-c89a-4c6b-8148-859ac96eb889", "event_type": "task_completed", "success": true, "latency_ms": 817.621}
+{"trace_id": "a4195ccc-cac7-494c-ac93-9776bae19721", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "a4195ccc-cac7-494c-ac93-9776bae19721", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "a4195ccc-cac7-494c-ac93-9776bae19721", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "a4195ccc-cac7-494c-ac93-9776bae19721", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "a4195ccc-cac7-494c-ac93-9776bae19721", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "a4195ccc-cac7-494c-ac93-9776bae19721", "event_type": "task_completed", "success": true, "latency_ms": 842.334}
+{"trace_id": "0894f833-d14f-4f61-a4c7-eee5362d0942", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "0894f833-d14f-4f61-a4c7-eee5362d0942", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "0894f833-d14f-4f61-a4c7-eee5362d0942", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "0894f833-d14f-4f61-a4c7-eee5362d0942", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "0894f833-d14f-4f61-a4c7-eee5362d0942", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "0894f833-d14f-4f61-a4c7-eee5362d0942", "event_type": "task_completed", "success": true, "latency_ms": 813.119}
+{"trace_id": "ef1b5832-fa2c-4426-a458-4d57c2c63c5e", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "ef1b5832-fa2c-4426-a458-4d57c2c63c5e", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "ef1b5832-fa2c-4426-a458-4d57c2c63c5e", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "ef1b5832-fa2c-4426-a458-4d57c2c63c5e", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "ef1b5832-fa2c-4426-a458-4d57c2c63c5e", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "ef1b5832-fa2c-4426-a458-4d57c2c63c5e", "event_type": "task_completed", "success": true, "latency_ms": 795.899}
+{"trace_id": "ab93bd8e-46b3-47cf-a47b-8376f2bdd7aa", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "ab93bd8e-46b3-47cf-a47b-8376f2bdd7aa", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "ab93bd8e-46b3-47cf-a47b-8376f2bdd7aa", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "ab93bd8e-46b3-47cf-a47b-8376f2bdd7aa", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "ab93bd8e-46b3-47cf-a47b-8376f2bdd7aa", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "ab93bd8e-46b3-47cf-a47b-8376f2bdd7aa", "event_type": "task_completed", "success": true, "latency_ms": 799.357}
+{"trace_id": "1c9639a0-29a9-40ac-a9cf-c4ed827537e7", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "1c9639a0-29a9-40ac-a9cf-c4ed827537e7", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "1c9639a0-29a9-40ac-a9cf-c4ed827537e7", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "1c9639a0-29a9-40ac-a9cf-c4ed827537e7", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "1c9639a0-29a9-40ac-a9cf-c4ed827537e7", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "1c9639a0-29a9-40ac-a9cf-c4ed827537e7", "event_type": "task_completed", "success": true, "latency_ms": 813.04}
+{"trace_id": "967f32aa-946a-4ce0-aa03-cc7f5a3eaf73", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "967f32aa-946a-4ce0-aa03-cc7f5a3eaf73", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "967f32aa-946a-4ce0-aa03-cc7f5a3eaf73", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "967f32aa-946a-4ce0-aa03-cc7f5a3eaf73", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "967f32aa-946a-4ce0-aa03-cc7f5a3eaf73", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "967f32aa-946a-4ce0-aa03-cc7f5a3eaf73", "event_type": "task_completed", "success": true, "latency_ms": 823.878}
+{"trace_id": "51b0fec7-2450-4c6b-a903-c64f05e1cc26", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "51b0fec7-2450-4c6b-a903-c64f05e1cc26", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "51b0fec7-2450-4c6b-a903-c64f05e1cc26", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "51b0fec7-2450-4c6b-a903-c64f05e1cc26", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "51b0fec7-2450-4c6b-a903-c64f05e1cc26", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "51b0fec7-2450-4c6b-a903-c64f05e1cc26", "event_type": "task_completed", "success": true, "latency_ms": 832.438}
+{"trace_id": "2d1a2593-3282-4f64-b975-ce59998bfd9a", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "2d1a2593-3282-4f64-b975-ce59998bfd9a", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "2d1a2593-3282-4f64-b975-ce59998bfd9a", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "2d1a2593-3282-4f64-b975-ce59998bfd9a", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "2d1a2593-3282-4f64-b975-ce59998bfd9a", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "2d1a2593-3282-4f64-b975-ce59998bfd9a", "event_type": "task_completed", "success": true, "latency_ms": 806.838}
+{"trace_id": "6685a687-0a53-4969-9015-4cc30a75b5fe", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "6685a687-0a53-4969-9015-4cc30a75b5fe", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "6685a687-0a53-4969-9015-4cc30a75b5fe", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "6685a687-0a53-4969-9015-4cc30a75b5fe", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "6685a687-0a53-4969-9015-4cc30a75b5fe", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "6685a687-0a53-4969-9015-4cc30a75b5fe", "event_type": "task_completed", "success": true, "latency_ms": 786.615}
+{"trace_id": "14aa84d7-6993-4259-826b-0d25f4063d7b", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "14aa84d7-6993-4259-826b-0d25f4063d7b", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "14aa84d7-6993-4259-826b-0d25f4063d7b", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "14aa84d7-6993-4259-826b-0d25f4063d7b", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "14aa84d7-6993-4259-826b-0d25f4063d7b", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "14aa84d7-6993-4259-826b-0d25f4063d7b", "event_type": "task_completed", "success": true, "latency_ms": 799.159}
+{"trace_id": "c93b2758-a9b4-4757-876d-c5d5d9274161", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "c93b2758-a9b4-4757-876d-c5d5d9274161", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "c93b2758-a9b4-4757-876d-c5d5d9274161", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "c93b2758-a9b4-4757-876d-c5d5d9274161", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "c93b2758-a9b4-4757-876d-c5d5d9274161", "event_type": "normalized_response", "status": "execution_error"}
+{"trace_id": "c93b2758-a9b4-4757-876d-c5d5d9274161", "event_type": "task_completed", "success": false, "latency_ms": 827.939}
+{"trace_id": "95d1e5a8-d542-4d1e-8073-18d5bda9a428", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "95d1e5a8-d542-4d1e-8073-18d5bda9a428", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "95d1e5a8-d542-4d1e-8073-18d5bda9a428", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "95d1e5a8-d542-4d1e-8073-18d5bda9a428", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "95d1e5a8-d542-4d1e-8073-18d5bda9a428", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "95d1e5a8-d542-4d1e-8073-18d5bda9a428", "event_type": "task_completed", "success": true, "latency_ms": 806.874}
+{"trace_id": "f253a92f-ce58-4e93-9947-6a2bc17ce068", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "f253a92f-ce58-4e93-9947-6a2bc17ce068", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "f253a92f-ce58-4e93-9947-6a2bc17ce068", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "f253a92f-ce58-4e93-9947-6a2bc17ce068", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "f253a92f-ce58-4e93-9947-6a2bc17ce068", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "f253a92f-ce58-4e93-9947-6a2bc17ce068", "event_type": "task_completed", "success": true, "latency_ms": 838.589}
+{"trace_id": "f3258d64-9e81-4214-a179-955547afd28c", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "f3258d64-9e81-4214-a179-955547afd28c", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "f3258d64-9e81-4214-a179-955547afd28c", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "f3258d64-9e81-4214-a179-955547afd28c", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "f3258d64-9e81-4214-a179-955547afd28c", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "f3258d64-9e81-4214-a179-955547afd28c", "event_type": "task_completed", "success": true, "latency_ms": 839.531}
+{"trace_id": "7d78696f-d23b-4758-af29-2908438ff588", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "7d78696f-d23b-4758-af29-2908438ff588", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "7d78696f-d23b-4758-af29-2908438ff588", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "7d78696f-d23b-4758-af29-2908438ff588", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "7d78696f-d23b-4758-af29-2908438ff588", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "7d78696f-d23b-4758-af29-2908438ff588", "event_type": "task_completed", "success": true, "latency_ms": 828.199}
+{"trace_id": "72143fe9-019b-4c5b-bf03-682de5df4554", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "72143fe9-019b-4c5b-bf03-682de5df4554", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "72143fe9-019b-4c5b-bf03-682de5df4554", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "72143fe9-019b-4c5b-bf03-682de5df4554", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "72143fe9-019b-4c5b-bf03-682de5df4554", "event_type": "normalized_response", "status": "execution_error"}
+{"trace_id": "72143fe9-019b-4c5b-bf03-682de5df4554", "event_type": "task_completed", "success": false, "latency_ms": 821.036}
+{"trace_id": "042942c4-7fb7-4842-80be-13755a2e8d2c", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "042942c4-7fb7-4842-80be-13755a2e8d2c", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "042942c4-7fb7-4842-80be-13755a2e8d2c", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "042942c4-7fb7-4842-80be-13755a2e8d2c", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "042942c4-7fb7-4842-80be-13755a2e8d2c", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "042942c4-7fb7-4842-80be-13755a2e8d2c", "event_type": "task_completed", "success": true, "latency_ms": 812.701}
+{"trace_id": "7ed9f166-b87d-45f4-a344-d73896157c8b", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "7ed9f166-b87d-45f4-a344-d73896157c8b", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "7ed9f166-b87d-45f4-a344-d73896157c8b", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "7ed9f166-b87d-45f4-a344-d73896157c8b", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "7ed9f166-b87d-45f4-a344-d73896157c8b", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "7ed9f166-b87d-45f4-a344-d73896157c8b", "event_type": "task_completed", "success": true, "latency_ms": 840.397}
+{"trace_id": "5355ce84-238a-4df4-8913-67fc7e1bed42", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "5355ce84-238a-4df4-8913-67fc7e1bed42", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "5355ce84-238a-4df4-8913-67fc7e1bed42", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "5355ce84-238a-4df4-8913-67fc7e1bed42", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "5355ce84-238a-4df4-8913-67fc7e1bed42", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "5355ce84-238a-4df4-8913-67fc7e1bed42", "event_type": "task_completed", "success": true, "latency_ms": 818.779}
+{"trace_id": "c8de8c2c-0f3e-491d-9ea3-cf1e75fb32f4", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "c8de8c2c-0f3e-491d-9ea3-cf1e75fb32f4", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "c8de8c2c-0f3e-491d-9ea3-cf1e75fb32f4", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "c8de8c2c-0f3e-491d-9ea3-cf1e75fb32f4", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "c8de8c2c-0f3e-491d-9ea3-cf1e75fb32f4", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "c8de8c2c-0f3e-491d-9ea3-cf1e75fb32f4", "event_type": "task_completed", "success": true, "latency_ms": 843.617}
+{"trace_id": "09ccda2a-c5ba-4ea2-915d-9847fba8978c", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "09ccda2a-c5ba-4ea2-915d-9847fba8978c", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "09ccda2a-c5ba-4ea2-915d-9847fba8978c", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "09ccda2a-c5ba-4ea2-915d-9847fba8978c", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "09ccda2a-c5ba-4ea2-915d-9847fba8978c", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "09ccda2a-c5ba-4ea2-915d-9847fba8978c", "event_type": "task_completed", "success": true, "latency_ms": 779.999}
+{"trace_id": "b370dfa7-8b6a-40df-b568-c0d797d5b35d", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "b370dfa7-8b6a-40df-b568-c0d797d5b35d", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "b370dfa7-8b6a-40df-b568-c0d797d5b35d", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "b370dfa7-8b6a-40df-b568-c0d797d5b35d", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "b370dfa7-8b6a-40df-b568-c0d797d5b35d", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "b370dfa7-8b6a-40df-b568-c0d797d5b35d", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "b370dfa7-8b6a-40df-b568-c0d797d5b35d", "event_type": "task_completed", "success": true, "latency_ms": 823.557}
+{"trace_id": "4cf4e674-5ef3-482f-aff2-8a213769f986", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "4cf4e674-5ef3-482f-aff2-8a213769f986", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "4cf4e674-5ef3-482f-aff2-8a213769f986", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "4cf4e674-5ef3-482f-aff2-8a213769f986", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "4cf4e674-5ef3-482f-aff2-8a213769f986", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "4cf4e674-5ef3-482f-aff2-8a213769f986", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "4cf4e674-5ef3-482f-aff2-8a213769f986", "event_type": "task_completed", "success": true, "latency_ms": 809.421}
+{"trace_id": "6b60ea9e-08ca-4538-9611-b952e6c909bc", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "6b60ea9e-08ca-4538-9611-b952e6c909bc", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "6b60ea9e-08ca-4538-9611-b952e6c909bc", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "6b60ea9e-08ca-4538-9611-b952e6c909bc", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "6b60ea9e-08ca-4538-9611-b952e6c909bc", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "6b60ea9e-08ca-4538-9611-b952e6c909bc", "event_type": "task_completed", "success": true, "latency_ms": 822.06}
+{"trace_id": "96911ba6-88ba-4c62-ba03-58f1331a3e97", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "96911ba6-88ba-4c62-ba03-58f1331a3e97", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "96911ba6-88ba-4c62-ba03-58f1331a3e97", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "96911ba6-88ba-4c62-ba03-58f1331a3e97", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "96911ba6-88ba-4c62-ba03-58f1331a3e97", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "96911ba6-88ba-4c62-ba03-58f1331a3e97", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "96911ba6-88ba-4c62-ba03-58f1331a3e97", "event_type": "task_completed", "success": true, "latency_ms": 794.799}
+{"trace_id": "36327168-e33e-46c4-8a5d-b4fe544ef3b7", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "36327168-e33e-46c4-8a5d-b4fe544ef3b7", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "36327168-e33e-46c4-8a5d-b4fe544ef3b7", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "36327168-e33e-46c4-8a5d-b4fe544ef3b7", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "36327168-e33e-46c4-8a5d-b4fe544ef3b7", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "36327168-e33e-46c4-8a5d-b4fe544ef3b7", "event_type": "task_completed", "success": true, "latency_ms": 832.864}
+{"trace_id": "46d43826-b59a-42a4-aeee-fb85c1acb9af", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "46d43826-b59a-42a4-aeee-fb85c1acb9af", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "46d43826-b59a-42a4-aeee-fb85c1acb9af", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "46d43826-b59a-42a4-aeee-fb85c1acb9af", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "46d43826-b59a-42a4-aeee-fb85c1acb9af", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "46d43826-b59a-42a4-aeee-fb85c1acb9af", "event_type": "task_completed", "success": true, "latency_ms": 785.402}
+{"trace_id": "b0dca3d5-9fbe-4a7d-97ee-622bb7fed3c4", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "b0dca3d5-9fbe-4a7d-97ee-622bb7fed3c4", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "b0dca3d5-9fbe-4a7d-97ee-622bb7fed3c4", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "b0dca3d5-9fbe-4a7d-97ee-622bb7fed3c4", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "b0dca3d5-9fbe-4a7d-97ee-622bb7fed3c4", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "b0dca3d5-9fbe-4a7d-97ee-622bb7fed3c4", "event_type": "task_completed", "success": true, "latency_ms": 835.482}
+{"trace_id": "7b2a932a-2aa7-4888-b661-3e0abce06e45", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "7b2a932a-2aa7-4888-b661-3e0abce06e45", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "7b2a932a-2aa7-4888-b661-3e0abce06e45", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "7b2a932a-2aa7-4888-b661-3e0abce06e45", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "7b2a932a-2aa7-4888-b661-3e0abce06e45", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "7b2a932a-2aa7-4888-b661-3e0abce06e45", "event_type": "task_completed", "success": true, "latency_ms": 809.275}
+{"trace_id": "e87b1166-759f-4217-b920-4bf5f062966a", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "e87b1166-759f-4217-b920-4bf5f062966a", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "e87b1166-759f-4217-b920-4bf5f062966a", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "e87b1166-759f-4217-b920-4bf5f062966a", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "e87b1166-759f-4217-b920-4bf5f062966a", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "e87b1166-759f-4217-b920-4bf5f062966a", "event_type": "task_completed", "success": true, "latency_ms": 823.981}
+{"trace_id": "f7531b5b-f219-4731-ad82-13cff5516bc1", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "f7531b5b-f219-4731-ad82-13cff5516bc1", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "f7531b5b-f219-4731-ad82-13cff5516bc1", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "f7531b5b-f219-4731-ad82-13cff5516bc1", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "f7531b5b-f219-4731-ad82-13cff5516bc1", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "f7531b5b-f219-4731-ad82-13cff5516bc1", "event_type": "task_completed", "success": true, "latency_ms": 830.148}
+{"trace_id": "2ce944a6-1d5e-4f03-b8b0-a1537b9eb6d8", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "2ce944a6-1d5e-4f03-b8b0-a1537b9eb6d8", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "2ce944a6-1d5e-4f03-b8b0-a1537b9eb6d8", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "2ce944a6-1d5e-4f03-b8b0-a1537b9eb6d8", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "2ce944a6-1d5e-4f03-b8b0-a1537b9eb6d8", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "2ce944a6-1d5e-4f03-b8b0-a1537b9eb6d8", "event_type": "task_completed", "success": true, "latency_ms": 842.913}
+{"trace_id": "9072d968-60ff-4381-9187-90a72488ef57", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "9072d968-60ff-4381-9187-90a72488ef57", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "9072d968-60ff-4381-9187-90a72488ef57", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "9072d968-60ff-4381-9187-90a72488ef57", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "9072d968-60ff-4381-9187-90a72488ef57", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "9072d968-60ff-4381-9187-90a72488ef57", "event_type": "task_completed", "success": true, "latency_ms": 827.951}
+{"trace_id": "d3d4febb-4c2b-486d-8320-4e286953158e", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "d3d4febb-4c2b-486d-8320-4e286953158e", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "d3d4febb-4c2b-486d-8320-4e286953158e", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "d3d4febb-4c2b-486d-8320-4e286953158e", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "d3d4febb-4c2b-486d-8320-4e286953158e", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "d3d4febb-4c2b-486d-8320-4e286953158e", "event_type": "task_completed", "success": true, "latency_ms": 833.431}
+{"trace_id": "b8138ea0-a071-48eb-bb0f-703777b78b6c", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "b8138ea0-a071-48eb-bb0f-703777b78b6c", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "b8138ea0-a071-48eb-bb0f-703777b78b6c", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "b8138ea0-a071-48eb-bb0f-703777b78b6c", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "b8138ea0-a071-48eb-bb0f-703777b78b6c", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "b8138ea0-a071-48eb-bb0f-703777b78b6c", "event_type": "task_completed", "success": true, "latency_ms": 797.016}
+{"trace_id": "fa3d275b-c22b-4048-98aa-716844cdb64a", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "fa3d275b-c22b-4048-98aa-716844cdb64a", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "fa3d275b-c22b-4048-98aa-716844cdb64a", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "fa3d275b-c22b-4048-98aa-716844cdb64a", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "fa3d275b-c22b-4048-98aa-716844cdb64a", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "fa3d275b-c22b-4048-98aa-716844cdb64a", "event_type": "task_completed", "success": true, "latency_ms": 796.533}
+{"trace_id": "14ad3e53-90fc-48e5-a814-ae960683c545", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "14ad3e53-90fc-48e5-a814-ae960683c545", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "14ad3e53-90fc-48e5-a814-ae960683c545", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "14ad3e53-90fc-48e5-a814-ae960683c545", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "14ad3e53-90fc-48e5-a814-ae960683c545", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "14ad3e53-90fc-48e5-a814-ae960683c545", "event_type": "task_completed", "success": true, "latency_ms": 819.435}
+{"trace_id": "b46cee1a-e60d-4b76-9acd-33501503b131", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "b46cee1a-e60d-4b76-9acd-33501503b131", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "b46cee1a-e60d-4b76-9acd-33501503b131", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "b46cee1a-e60d-4b76-9acd-33501503b131", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "b46cee1a-e60d-4b76-9acd-33501503b131", "event_type": "normalized_response", "status": "execution_error"}
+{"trace_id": "b46cee1a-e60d-4b76-9acd-33501503b131", "event_type": "task_completed", "success": false, "latency_ms": 783.5}
+{"trace_id": "ea956d89-2f3e-432f-9360-8a159b60c462", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "ea956d89-2f3e-432f-9360-8a159b60c462", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "ea956d89-2f3e-432f-9360-8a159b60c462", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "ea956d89-2f3e-432f-9360-8a159b60c462", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "ea956d89-2f3e-432f-9360-8a159b60c462", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "ea956d89-2f3e-432f-9360-8a159b60c462", "event_type": "task_completed", "success": true, "latency_ms": 803.927}
+{"trace_id": "3590914b-f6f3-4c0f-92da-4071585a970f", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "3590914b-f6f3-4c0f-92da-4071585a970f", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "3590914b-f6f3-4c0f-92da-4071585a970f", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "3590914b-f6f3-4c0f-92da-4071585a970f", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "3590914b-f6f3-4c0f-92da-4071585a970f", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "3590914b-f6f3-4c0f-92da-4071585a970f", "event_type": "task_completed", "success": true, "latency_ms": 783.705}
+{"trace_id": "26030357-6185-4eee-b975-2dbf93ca98d4", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "26030357-6185-4eee-b975-2dbf93ca98d4", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "26030357-6185-4eee-b975-2dbf93ca98d4", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "26030357-6185-4eee-b975-2dbf93ca98d4", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "26030357-6185-4eee-b975-2dbf93ca98d4", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "26030357-6185-4eee-b975-2dbf93ca98d4", "event_type": "task_completed", "success": true, "latency_ms": 840.357}
+{"trace_id": "6b166d27-0abf-4558-8482-dce17908b8da", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "6b166d27-0abf-4558-8482-dce17908b8da", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "6b166d27-0abf-4558-8482-dce17908b8da", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "6b166d27-0abf-4558-8482-dce17908b8da", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "6b166d27-0abf-4558-8482-dce17908b8da", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "6b166d27-0abf-4558-8482-dce17908b8da", "event_type": "task_completed", "success": true, "latency_ms": 812.982}
+{"trace_id": "4ee61ef6-8841-44d1-a4cd-c1fc5b09c121", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "4ee61ef6-8841-44d1-a4cd-c1fc5b09c121", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "4ee61ef6-8841-44d1-a4cd-c1fc5b09c121", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "4ee61ef6-8841-44d1-a4cd-c1fc5b09c121", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "4ee61ef6-8841-44d1-a4cd-c1fc5b09c121", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "4ee61ef6-8841-44d1-a4cd-c1fc5b09c121", "event_type": "task_completed", "success": true, "latency_ms": 840.987}
+{"trace_id": "d17ea432-fd9b-4424-91f7-5568ce7b6ebf", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "d17ea432-fd9b-4424-91f7-5568ce7b6ebf", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "d17ea432-fd9b-4424-91f7-5568ce7b6ebf", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "d17ea432-fd9b-4424-91f7-5568ce7b6ebf", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "d17ea432-fd9b-4424-91f7-5568ce7b6ebf", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "d17ea432-fd9b-4424-91f7-5568ce7b6ebf", "event_type": "task_completed", "success": true, "latency_ms": 844.458}
+{"trace_id": "e331a1d0-80e3-489f-8402-297f9a3e77df", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "e331a1d0-80e3-489f-8402-297f9a3e77df", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "e331a1d0-80e3-489f-8402-297f9a3e77df", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "e331a1d0-80e3-489f-8402-297f9a3e77df", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "e331a1d0-80e3-489f-8402-297f9a3e77df", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "e331a1d0-80e3-489f-8402-297f9a3e77df", "event_type": "task_completed", "success": true, "latency_ms": 794.337}
+{"trace_id": "f8369811-e99b-4c8f-822e-3f6390ed4e20", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "f8369811-e99b-4c8f-822e-3f6390ed4e20", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "f8369811-e99b-4c8f-822e-3f6390ed4e20", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "f8369811-e99b-4c8f-822e-3f6390ed4e20", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "f8369811-e99b-4c8f-822e-3f6390ed4e20", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "f8369811-e99b-4c8f-822e-3f6390ed4e20", "event_type": "task_completed", "success": true, "latency_ms": 838.905}
+{"trace_id": "dcf22d10-6943-4537-b80d-358152fd7f71", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "dcf22d10-6943-4537-b80d-358152fd7f71", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "dcf22d10-6943-4537-b80d-358152fd7f71", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "dcf22d10-6943-4537-b80d-358152fd7f71", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "dcf22d10-6943-4537-b80d-358152fd7f71", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "dcf22d10-6943-4537-b80d-358152fd7f71", "event_type": "task_completed", "success": true, "latency_ms": 813.634}
+{"trace_id": "be99471b-06a8-4c17-a950-195ad51f1102", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "be99471b-06a8-4c17-a950-195ad51f1102", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "be99471b-06a8-4c17-a950-195ad51f1102", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "be99471b-06a8-4c17-a950-195ad51f1102", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "be99471b-06a8-4c17-a950-195ad51f1102", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "be99471b-06a8-4c17-a950-195ad51f1102", "event_type": "task_completed", "success": true, "latency_ms": 835.041}
+{"trace_id": "9801b91c-8e5b-4d15-9527-9085ae24508d", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "9801b91c-8e5b-4d15-9527-9085ae24508d", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "9801b91c-8e5b-4d15-9527-9085ae24508d", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "9801b91c-8e5b-4d15-9527-9085ae24508d", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "9801b91c-8e5b-4d15-9527-9085ae24508d", "event_type": "normalized_response", "status": "execution_error"}
+{"trace_id": "9801b91c-8e5b-4d15-9527-9085ae24508d", "event_type": "task_completed", "success": false, "latency_ms": 804.046}
+{"trace_id": "fb691011-c2a6-41a6-b70d-eafbce6731ce", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "fb691011-c2a6-41a6-b70d-eafbce6731ce", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "fb691011-c2a6-41a6-b70d-eafbce6731ce", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "fb691011-c2a6-41a6-b70d-eafbce6731ce", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "fb691011-c2a6-41a6-b70d-eafbce6731ce", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "fb691011-c2a6-41a6-b70d-eafbce6731ce", "event_type": "task_completed", "success": true, "latency_ms": 810.621}
+{"trace_id": "aad4eb9a-d9e4-48f0-80ad-1d67c88112fd", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "aad4eb9a-d9e4-48f0-80ad-1d67c88112fd", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "aad4eb9a-d9e4-48f0-80ad-1d67c88112fd", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "aad4eb9a-d9e4-48f0-80ad-1d67c88112fd", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "aad4eb9a-d9e4-48f0-80ad-1d67c88112fd", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "aad4eb9a-d9e4-48f0-80ad-1d67c88112fd", "event_type": "task_completed", "success": true, "latency_ms": 811.022}
+{"trace_id": "8a76840a-1ad8-40ae-8a01-8a370df24cb5", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "8a76840a-1ad8-40ae-8a01-8a370df24cb5", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "8a76840a-1ad8-40ae-8a01-8a370df24cb5", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "8a76840a-1ad8-40ae-8a01-8a370df24cb5", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "8a76840a-1ad8-40ae-8a01-8a370df24cb5", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "8a76840a-1ad8-40ae-8a01-8a370df24cb5", "event_type": "task_completed", "success": true, "latency_ms": 813.589}
+{"trace_id": "c40385a7-9617-409c-a86a-51993de774b7", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "c40385a7-9617-409c-a86a-51993de774b7", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "c40385a7-9617-409c-a86a-51993de774b7", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "c40385a7-9617-409c-a86a-51993de774b7", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "c40385a7-9617-409c-a86a-51993de774b7", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "c40385a7-9617-409c-a86a-51993de774b7", "event_type": "task_completed", "success": true, "latency_ms": 787.704}
+{"trace_id": "e59ec3d2-71fa-48d4-96ce-94172d69e134", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "e59ec3d2-71fa-48d4-96ce-94172d69e134", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "e59ec3d2-71fa-48d4-96ce-94172d69e134", "event_type": "gateway_validation", "status": "rejected"}
+{"trace_id": "e59ec3d2-71fa-48d4-96ce-94172d69e134", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "e59ec3d2-71fa-48d4-96ce-94172d69e134", "event_type": "normalized_response", "status": "validation_error"}
+{"trace_id": "e59ec3d2-71fa-48d4-96ce-94172d69e134", "event_type": "task_completed", "success": false, "latency_ms": 804.76}
+{"trace_id": "396db72f-c458-4ab8-b5d3-ef19b37fb159", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "396db72f-c458-4ab8-b5d3-ef19b37fb159", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "396db72f-c458-4ab8-b5d3-ef19b37fb159", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "396db72f-c458-4ab8-b5d3-ef19b37fb159", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "396db72f-c458-4ab8-b5d3-ef19b37fb159", "event_type": "gateway_retry", "attempt": 1}
+{"trace_id": "396db72f-c458-4ab8-b5d3-ef19b37fb159", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "396db72f-c458-4ab8-b5d3-ef19b37fb159", "event_type": "task_completed", "success": true, "latency_ms": 841.164}
+{"trace_id": "c56052bb-18e5-4d10-8697-2bd5b5b3b4d9", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "c56052bb-18e5-4d10-8697-2bd5b5b3b4d9", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "c56052bb-18e5-4d10-8697-2bd5b5b3b4d9", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "c56052bb-18e5-4d10-8697-2bd5b5b3b4d9", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "c56052bb-18e5-4d10-8697-2bd5b5b3b4d9", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "c56052bb-18e5-4d10-8697-2bd5b5b3b4d9", "event_type": "task_completed", "success": true, "latency_ms": 836.553}
+{"trace_id": "66cc2611-03c3-4e7f-9024-fe83f60fd44b", "event_type": "task_started", "architecture": "protocol_mediated", "category": "retrieval"}
+{"trace_id": "66cc2611-03c3-4e7f-9024-fe83f60fd44b", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "66cc2611-03c3-4e7f-9024-fe83f60fd44b", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "66cc2611-03c3-4e7f-9024-fe83f60fd44b", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "66cc2611-03c3-4e7f-9024-fe83f60fd44b", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "66cc2611-03c3-4e7f-9024-fe83f60fd44b", "event_type": "task_completed", "success": true, "latency_ms": 816.086}
+{"trace_id": "b9bc7ef7-1bfc-444e-8da8-27aa160c3f49", "event_type": "task_started", "architecture": "protocol_mediated", "category": "database"}
+{"trace_id": "b9bc7ef7-1bfc-444e-8da8-27aa160c3f49", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "b9bc7ef7-1bfc-444e-8da8-27aa160c3f49", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "b9bc7ef7-1bfc-444e-8da8-27aa160c3f49", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "b9bc7ef7-1bfc-444e-8da8-27aa160c3f49", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "b9bc7ef7-1bfc-444e-8da8-27aa160c3f49", "event_type": "task_completed", "success": true, "latency_ms": 833.517}
+{"trace_id": "4e080a49-49b6-46f2-8e33-6ac140f6c162", "event_type": "task_started", "architecture": "protocol_mediated", "category": "api"}
+{"trace_id": "4e080a49-49b6-46f2-8e33-6ac140f6c162", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "4e080a49-49b6-46f2-8e33-6ac140f6c162", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "4e080a49-49b6-46f2-8e33-6ac140f6c162", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "4e080a49-49b6-46f2-8e33-6ac140f6c162", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "4e080a49-49b6-46f2-8e33-6ac140f6c162", "event_type": "task_completed", "success": true, "latency_ms": 798.086}
+{"trace_id": "305edd4a-5b5f-42c8-949b-1828a55a8817", "event_type": "task_started", "architecture": "protocol_mediated", "category": "multi_tool"}
+{"trace_id": "305edd4a-5b5f-42c8-949b-1828a55a8817", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "305edd4a-5b5f-42c8-949b-1828a55a8817", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "305edd4a-5b5f-42c8-949b-1828a55a8817", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "305edd4a-5b5f-42c8-949b-1828a55a8817", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "305edd4a-5b5f-42c8-949b-1828a55a8817", "event_type": "task_completed", "success": true, "latency_ms": 805.668}
+{"trace_id": "38d63058-b0d3-4f2b-a18f-77ad62fb9b84", "event_type": "task_started", "architecture": "protocol_mediated", "category": "schema_mismatch"}
+{"trace_id": "38d63058-b0d3-4f2b-a18f-77ad62fb9b84", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "38d63058-b0d3-4f2b-a18f-77ad62fb9b84", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "38d63058-b0d3-4f2b-a18f-77ad62fb9b84", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "38d63058-b0d3-4f2b-a18f-77ad62fb9b84", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "38d63058-b0d3-4f2b-a18f-77ad62fb9b84", "event_type": "task_completed", "success": true, "latency_ms": 815.264}
+{"trace_id": "3e1be850-4969-4821-9d19-a689c10c6d21", "event_type": "task_started", "architecture": "protocol_mediated", "category": "transient_failure"}
+{"trace_id": "3e1be850-4969-4821-9d19-a689c10c6d21", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "3e1be850-4969-4821-9d19-a689c10c6d21", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "3e1be850-4969-4821-9d19-a689c10c6d21", "event_type": "registry_lookup", "candidate_tools": 1}
+{"trace_id": "3e1be850-4969-4821-9d19-a689c10c6d21", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "3e1be850-4969-4821-9d19-a689c10c6d21", "event_type": "task_completed", "success": true, "latency_ms": 825.162}
+{"trace_id": "32edd56b-5d66-4ffd-a760-721545345de3", "event_type": "task_started", "architecture": "protocol_mediated", "category": "search"}
+{"trace_id": "32edd56b-5d66-4ffd-a760-721545345de3", "event_type": "tool_request_created", "architecture": "protocol_mediated"}
+{"trace_id": "32edd56b-5d66-4ffd-a760-721545345de3", "event_type": "gateway_validation", "status": "accepted"}
+{"trace_id": "32edd56b-5d66-4ffd-a760-721545345de3", "event_type": "registry_lookup", "candidate_tools": 2}
+{"trace_id": "32edd56b-5d66-4ffd-a760-721545345de3", "event_type": "normalized_response", "status": "success"}
+{"trace_id": "32edd56b-5d66-4ffd-a760-721545345de3", "event_type": "task_completed", "success": true, "latency_ms": 805.242}

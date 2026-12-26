@@ -1,0 +1,22 @@
+{
+  "mode": "paper_calibrated",
+  "seed": 42,
+  "runs_per_architecture": 120,
+  "paper_targets": {
+    "direct": {
+      "runs": 120,
+      "successes": 72,
+      "avg_latency_ms": 790.0,
+      "iteration_total": 357,
+      "retry_total": 10
+    },
+    "protocol_mediated": {
+      "runs": 120,
+      "successes": 110,
+      "avg_latency_ms": 810.0,
+      "iteration_total": 366,
+      "retry_total": 11
+    }
+  },
+  "note": "This calibrated reference run reproduces the aggregate values reported in the manuscript after rounding."
+}

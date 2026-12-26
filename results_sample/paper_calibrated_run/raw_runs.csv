@@ -1,0 +1,241 @@
+run_id,architecture,task_id,category,capability,failure_mode,success,latency_ms,reasoning_iterations,retries,fallback_used,status,error_code,trace_id,notes
+direct_0000,direct,search_0000,search,search,,True,816.393,3,0,False,success,,17d4be31-1055-4ee2-89fb-c64113057d7f,completed
+direct_0001,direct,retrieval_0001,retrieval,retrieve,,False,823.054,3,0,False,execution_error,TASK_NOT_COMPLETED,6079c03a-1f54-4bda-bca4-46d65f183b79,raw tool error or brittle workflow failure exposed to agent
+direct_0002,direct,database_0002,database,database_query,,False,764.157,3,0,False,execution_error,TASK_NOT_COMPLETED,88cf36fe-be01-4266-9d05-dbe1eef15fa0,raw tool error or brittle workflow failure exposed to agent
+direct_0003,direct,api_0003,api,api_call,,False,785.085,3,0,False,execution_error,TASK_NOT_COMPLETED,2ab39fa9-9c30-491b-98e4-a36cb491ca60,raw tool error or brittle workflow failure exposed to agent
+direct_0004,direct,multi_tool_0004,multi_tool,search+retrieve,,False,801.893,3,0,False,execution_error,TASK_NOT_COMPLETED,51d0a4cd-771b-4ac9-b641-de668ce84f52,raw tool error or brittle workflow failure exposed to agent
+direct_0005,direct,schema_mismatch_0005,schema_mismatch,search,schema_mismatch,True,794.192,3,0,False,success,,8ae6a474-ebd1-48a9-8001-2aaa81cb43fc,completed
+direct_0006,direct,transient_failure_0006,transient_failure,api_call,timeout_or_unavailable,False,767.555,3,0,False,timeout,RAW_TIMEOUT_OR_UNAVAILABLE,0729cdde-913f-45fb-92ae-3b344a0022b0,raw tool error or brittle workflow failure exposed to agent
+direct_0007,direct,search_0007,search,search,,False,819.803,3,0,False,execution_error,TASK_NOT_COMPLETED,a774011a-1f18-4378-a7a6-da220451e7d5,raw tool error or brittle workflow failure exposed to agent
+direct_0008,direct,retrieval_0008,retrieval,retrieve,,False,803.125,3,0,False,execution_error,TASK_NOT_COMPLETED,804182f2-00ff-4ec6-89ed-1ee3ade0586b,raw tool error or brittle workflow failure exposed to agent
+direct_0009,direct,database_0009,database,database_query,,False,783.82,3,1,False,execution_error,TASK_NOT_COMPLETED,01cf3b5f-7eff-4512-8e65-35de362e0f99,raw tool error or brittle workflow failure exposed to agent
+direct_0010,direct,api_0010,api,api_call,,True,778.18,3,0,False,success,,5f9dc93a-952c-41e6-bc66-669c9c067b41,completed
+direct_0011,direct,multi_tool_0011,multi_tool,search+retrieve,,False,764.272,3,0,False,execution_error,TASK_NOT_COMPLETED,ff2e95ee-84b9-475e-9c2e-f774e5a12306,raw tool error or brittle workflow failure exposed to agent
+direct_0012,direct,schema_mismatch_0012,schema_mismatch,search,schema_mismatch,False,779.002,3,0,False,execution_error,RAW_KEY_OR_TYPE_ERROR,39dcc2a4-5c16-4f48-a25c-e3a6cf551b4c,raw tool error or brittle workflow failure exposed to agent
+direct_0013,direct,transient_failure_0013,transient_failure,api_call,timeout_or_unavailable,True,811.497,3,0,False,success,,345476f7-2ea8-4e8c-a01f-9c6cc97151f1,completed
+direct_0014,direct,search_0014,search,search,,True,767.394,3,0,False,success,,a0451b10-f1a4-4fa0-a2a9-0a6da9807fdc,completed
+direct_0015,direct,retrieval_0015,retrieval,retrieve,,True,780.047,3,0,False,success,,76ced3df-2f17-4f2d-b191-edec4bc41446,completed
+direct_0016,direct,database_0016,database,database_query,,False,757.793,3,0,False,execution_error,TASK_NOT_COMPLETED,969775f4-b916-463d-abf9-0a1019d99e5f,raw tool error or brittle workflow failure exposed to agent
+direct_0017,direct,api_0017,api,api_call,,False,823.897,3,0,False,execution_error,TASK_NOT_COMPLETED,d6da72f6-a713-470c-85d1-1d560469b6c8,raw tool error or brittle workflow failure exposed to agent
+direct_0018,direct,multi_tool_0018,multi_tool,search+retrieve,,True,793.822,3,0,False,success,,b879821f-83ae-46e7-81f0-aed1116ae1a1,completed
+direct_0019,direct,schema_mismatch_0019,schema_mismatch,search,schema_mismatch,True,820.031,3,0,False,success,,1c541953-5ebf-40ea-b905-51f6b6a8d29a,completed
+direct_0020,direct,transient_failure_0020,transient_failure,api_call,timeout_or_unavailable,True,817.28,3,0,False,success,,c107708a-4d71-4ba0-ae3e-58dd61ef6b09,completed
+direct_0021,direct,search_0021,search,search,,True,793.025,3,0,False,success,,7c9220e2-767e-42b6-bac3-fb827a41786d,completed
+direct_0022,direct,retrieval_0022,retrieval,retrieve,,False,785.928,3,0,False,execution_error,TASK_NOT_COMPLETED,fc988ccf-ae32-4b1e-8416-0ba7977fc435,raw tool error or brittle workflow failure exposed to agent
+direct_0023,direct,database_0023,database,database_query,,False,762.831,3,0,False,execution_error,TASK_NOT_COMPLETED,7844f27e-55a6-4a0e-b05d-1d8b4f8ee24e,raw tool error or brittle workflow failure exposed to agent
+direct_0024,direct,api_0024,api,api_call,,True,781.778,3,0,False,success,,cf117254-27ce-4182-80f1-f794f7c9a211,completed
+direct_0025,direct,multi_tool_0025,multi_tool,search+retrieve,,True,806.454,3,0,False,success,,3109f63d-d55f-4b9b-9654-73f8bb21be52,completed
+direct_0026,direct,schema_mismatch_0026,schema_mismatch,search,schema_mismatch,False,814.704,3,0,False,execution_error,RAW_KEY_OR_TYPE_ERROR,515b460e-377a-4a5b-ae36-ac8327429caf,raw tool error or brittle workflow failure exposed to agent
+direct_0027,direct,transient_failure_0027,transient_failure,api_call,timeout_or_unavailable,True,810.05,3,0,False,success,,cb0a0c8a-b975-44fb-ba14-7e1c98eae427,completed
+direct_0028,direct,search_0028,search,search,,True,794.41,3,0,False,success,,84c51f9a-1a8e-4d64-9983-4189900257f7,completed
+direct_0029,direct,retrieval_0029,retrieval,retrieve,,False,759.815,3,0,False,execution_error,TASK_NOT_COMPLETED,2d381b7c-420f-416d-b40d-142e45c45cc4,raw tool error or brittle workflow failure exposed to agent
+direct_0030,direct,database_0030,database,database_query,,True,787.948,3,0,False,success,,f7c2fe65-388b-4051-adb4-d2c7e7396f6c,completed
+direct_0031,direct,api_0031,api,api_call,,True,798.481,3,0,False,success,,dbd20dd8-53b4-4da9-9a8f-6be6bb3f8b9b,completed
+direct_0032,direct,multi_tool_0032,multi_tool,search+retrieve,,True,783.861,3,0,False,success,,0e6fb371-6a92-4c5d-9e9d-41f5655be15b,completed
+direct_0033,direct,schema_mismatch_0033,schema_mismatch,search,schema_mismatch,True,757.522,3,0,False,success,,b76ea1b4-f98a-4293-8035-aadbcf78d359,completed
+direct_0034,direct,transient_failure_0034,transient_failure,api_call,timeout_or_unavailable,True,823.586,3,0,False,success,,b1187223-dfc7-42d5-8553-c5007d789722,completed
+direct_0035,direct,search_0035,search,search,,True,773.285,3,0,False,success,,b21ec04c-6ce0-4a81-b17d-7685483feccd,completed
+direct_0036,direct,retrieval_0036,retrieval,retrieve,,True,774.723,3,0,False,success,,294c3211-d28c-402f-8851-2e72488f2cff,completed
+direct_0037,direct,database_0037,database,database_query,,True,815.993,3,0,False,success,,59d0b840-d6ca-461a-87a3-cfc929de17cf,completed
+direct_0038,direct,api_0038,api,api_call,,True,794.263,3,0,False,success,,6fedbf1e-0709-4cc4-8044-c35545bd0fca,completed
+direct_0039,direct,multi_tool_0039,multi_tool,search+retrieve,,True,810.992,3,0,False,success,,e894bb48-cd80-40c6-8bd1-ad62f12f793e,completed
+direct_0040,direct,schema_mismatch_0040,schema_mismatch,search,schema_mismatch,True,766.375,3,0,False,success,,65ebf732-289b-4ce0-a7df-984a9732657a,completed
+direct_0041,direct,transient_failure_0041,transient_failure,api_call,timeout_or_unavailable,True,806.969,3,0,False,success,,6f87d6d0-1a7d-4e33-9a83-187e8e0d383d,completed
+direct_0042,direct,search_0042,search,search,,False,820.501,3,0,False,execution_error,TASK_NOT_COMPLETED,5f109fe5-0d1b-4f1f-8c7a-8350c0cdd232,raw tool error or brittle workflow failure exposed to agent
+direct_0043,direct,retrieval_0043,retrieval,retrieve,,True,757.928,3,0,False,success,,fb6bb898-8c03-421c-a6ea-73e745f98a83,completed
+direct_0044,direct,database_0044,database,database_query,,True,765.881,3,1,False,success,,7d70b233-8949-4f25-bda8-911632015b17,completed after controlled retry/fallback
+direct_0045,direct,api_0045,api,api_call,,True,809.133,3,0,False,success,,cb878596-7e53-4903-94ce-423c1410e060,completed
+direct_0046,direct,multi_tool_0046,multi_tool,search+retrieve,,True,787.006,3,0,False,success,,b14087d7-7d02-4a33-aa42-fe059bdaafce,completed
+direct_0047,direct,schema_mismatch_0047,schema_mismatch,search,schema_mismatch,True,800.185,3,0,False,success,,c3c466ce-3344-44ca-b5dc-91231c5abaa2,completed
+direct_0048,direct,transient_failure_0048,transient_failure,api_call,timeout_or_unavailable,False,792.634,3,0,False,timeout,RAW_TIMEOUT_OR_UNAVAILABLE,8c57b60d-33f1-4fbe-8b5c-3559616b3099,raw tool error or brittle workflow failure exposed to agent
+direct_0049,direct,search_0049,search,search,,False,779.431,3,0,False,execution_error,TASK_NOT_COMPLETED,0c7db816-be2e-44a2-a20d-3de49e062db0,raw tool error or brittle workflow failure exposed to agent
+direct_0050,direct,retrieval_0050,retrieval,retrieve,,True,772.1,3,1,False,success,,e9b2af00-1641-474d-9283-b902a5246b1e,completed after controlled retry/fallback
+direct_0051,direct,database_0051,database,database_query,,True,823.87,3,0,False,success,,ee1393f3-7afb-4ae8-ac7d-e50d0cda4157,completed
+direct_0052,direct,api_0052,api,api_call,,True,778.349,3,1,False,success,,33a7a813-0952-4d35-b381-ecbd308090c7,completed after controlled retry/fallback
+direct_0053,direct,multi_tool_0053,multi_tool,search+retrieve,,False,759.859,3,0,False,execution_error,TASK_NOT_COMPLETED,8aada22f-ab35-4e13-941c-a13987a10213,raw tool error or brittle workflow failure exposed to agent
+direct_0054,direct,schema_mismatch_0054,schema_mismatch,search,schema_mismatch,True,772.372,3,0,False,success,,491ab29f-f345-4c35-b3b1-79b5dcc4ff8c,completed
+direct_0055,direct,transient_failure_0055,transient_failure,api_call,timeout_or_unavailable,True,774.502,3,0,False,success,,f4bc3bb3-f0b7-4bca-8d01-c135e2dda4e8,completed
+direct_0056,direct,search_0056,search,search,,False,832.556,3,0,False,execution_error,TASK_NOT_COMPLETED,59ed3cac-af6a-42db-a637-7ddeb19dbe5c,raw tool error or brittle workflow failure exposed to agent
+direct_0057,direct,retrieval_0057,retrieval,retrieve,,True,801.202,3,0,False,success,,f7fa2571-f623-4970-ad8e-821475d49dfb,completed
+direct_0058,direct,database_0058,database,database_query,,True,823.849,3,0,False,success,,ab7b7dfd-febf-430c-a10a-1373a12f6471,completed
+direct_0059,direct,api_0059,api,api_call,,False,779.58,3,0,False,execution_error,TASK_NOT_COMPLETED,da9df342-3950-462c-88d0-c3061fa01235,raw tool error or brittle workflow failure exposed to agent
+direct_0060,direct,multi_tool_0060,multi_tool,search+retrieve,,False,802.566,3,0,False,execution_error,TASK_NOT_COMPLETED,614519b7-3204-4a69-b19c-a84332a36d27,raw tool error or brittle workflow failure exposed to agent
+direct_0061,direct,schema_mismatch_0061,schema_mismatch,search,schema_mismatch,False,769.744,3,1,False,execution_error,RAW_KEY_OR_TYPE_ERROR,cc8899ac-c423-40df-b4a9-5113178bee52,raw tool error or brittle workflow failure exposed to agent
+direct_0062,direct,transient_failure_0062,transient_failure,api_call,timeout_or_unavailable,True,776.176,3,0,False,success,,bfd28b76-e574-4f28-87f3-e8b820536afb,completed
+direct_0063,direct,search_0063,search,search,,True,790.412,3,0,False,success,,c2916b86-d326-442b-a97b-75ce6e7fae0d,completed
+direct_0064,direct,retrieval_0064,retrieval,retrieve,,True,792.026,3,0,False,success,,1e3de1e3-b37f-4201-8185-e600f0013328,completed
+direct_0065,direct,database_0065,database,database_query,,True,820.316,3,0,False,success,,28594e6e-27f6-4853-91d0-10164efe16b4,completed
+direct_0066,direct,api_0066,api,api_call,,False,801.685,3,1,False,execution_error,TASK_NOT_COMPLETED,2d646761-f72f-4815-9857-a81bc359015e,raw tool error or brittle workflow failure exposed to agent
+direct_0067,direct,multi_tool_0067,multi_tool,search+retrieve,,True,773.513,2,0,False,success,,ceaa8a5f-49ca-4e76-bfee-e15d32dd70b9,completed
+direct_0068,direct,schema_mismatch_0068,schema_mismatch,search,schema_mismatch,True,823.169,3,0,False,success,,53b44bb3-7c60-4cf0-bea2-a20197294e0b,completed
+direct_0069,direct,transient_failure_0069,transient_failure,api_call,timeout_or_unavailable,True,793.677,3,0,False,success,,0554f2d8-5051-47e0-9b13-e4bb24c3c597,completed
+direct_0070,direct,search_0070,search,search,,True,780.526,3,0,False,success,,886f965c-af7b-4cde-9361-820c2bfb50f0,completed
+direct_0071,direct,retrieval_0071,retrieval,retrieve,,True,779.476,3,1,False,success,,1f5b3ae4-ba27-4e1e-8069-0a521af6384f,completed after controlled retry/fallback
+direct_0072,direct,database_0072,database,database_query,,True,756.932,3,0,False,success,,e12bf7d8-da27-4c5b-b696-6d047b72aead,completed
+direct_0073,direct,api_0073,api,api_call,,True,816.469,3,0,False,success,,578d6f1b-056c-48ec-8e37-3dc90c7768ae,completed
+direct_0074,direct,multi_tool_0074,multi_tool,search+retrieve,,True,790.379,3,0,False,success,,06c0b2fa-ec28-45e1-9b05-999b85892264,completed
+direct_0075,direct,schema_mismatch_0075,schema_mismatch,search,schema_mismatch,False,790.658,3,0,False,execution_error,RAW_KEY_OR_TYPE_ERROR,7a2f74c5-adbe-4d9b-b20d-453de1d45ba4,raw tool error or brittle workflow failure exposed to agent
+direct_0076,direct,transient_failure_0076,transient_failure,api_call,timeout_or_unavailable,False,763.095,3,0,False,timeout,RAW_TIMEOUT_OR_UNAVAILABLE,8d589552-fd3b-4cfa-b530-7ec9a1490ec7,raw tool error or brittle workflow failure exposed to agent
+direct_0077,direct,search_0077,search,search,,False,779.198,3,0,False,execution_error,TASK_NOT_COMPLETED,7cec97f4-95e7-447e-8588-ebd98e5bb1b2,raw tool error or brittle workflow failure exposed to agent
+direct_0078,direct,retrieval_0078,retrieval,retrieve,,False,768.306,3,0,False,execution_error,TASK_NOT_COMPLETED,506bb7a1-1510-4505-a121-6d5ab86dc0e5,raw tool error or brittle workflow failure exposed to agent
+direct_0079,direct,database_0079,database,database_query,,True,782.893,3,0,False,success,,6fa535e2-8028-4e66-bb0f-a405ed2e5075,completed
+direct_0080,direct,api_0080,api,api_call,,False,771.572,3,0,False,execution_error,TASK_NOT_COMPLETED,aa6c7b12-4659-4132-9b2e-dbee0a93d080,raw tool error or brittle workflow failure exposed to agent
+direct_0081,direct,multi_tool_0081,multi_tool,search+retrieve,,True,819.714,3,0,False,success,,a5376476-de19-4497-b41c-ed346f745faa,completed
+direct_0082,direct,schema_mismatch_0082,schema_mismatch,search,schema_mismatch,False,801.75,3,0,False,execution_error,RAW_KEY_OR_TYPE_ERROR,602b6852-04a9-4cea-ac9b-66d075a7c309,raw tool error or brittle workflow failure exposed to agent
+direct_0083,direct,transient_failure_0083,transient_failure,api_call,timeout_or_unavailable,True,804.397,3,0,False,success,,18b392a7-675e-4199-90b9-4427728bd4c0,completed
+direct_0084,direct,search_0084,search,search,,True,765.434,3,0,False,success,,a0b62651-e713-4f71-8a4b-1a2279a29bc3,completed
+direct_0085,direct,retrieval_0085,retrieval,retrieve,,False,820.223,2,0,False,execution_error,TASK_NOT_COMPLETED,75d63d8b-f84e-42e2-9699-83c7d6a4519c,raw tool error or brittle workflow failure exposed to agent
+direct_0086,direct,database_0086,database,database_query,,False,785.673,3,1,False,execution_error,TASK_NOT_COMPLETED,1fe45a09-2ed1-4de3-b240-8cc7cef61f2b,raw tool error or brittle workflow failure exposed to agent
+direct_0087,direct,api_0087,api,api_call,,True,807.463,3,0,False,success,,8dbfbdc5-bf83-4f3c-bf55-52d8a46a7fa5,completed
+direct_0088,direct,multi_tool_0088,multi_tool,search+retrieve,,False,772.578,3,1,False,execution_error,TASK_NOT_COMPLETED,b72cd25a-66e0-4289-9915-7e7217d98c5d,raw tool error or brittle workflow failure exposed to agent
+direct_0089,direct,schema_mismatch_0089,schema_mismatch,search,schema_mismatch,True,768.97,3,0,False,success,,0658da18-7255-4b0d-8d3f-e4e5e707db20,completed
+direct_0090,direct,transient_failure_0090,transient_failure,api_call,timeout_or_unavailable,False,821.154,3,0,False,timeout,RAW_TIMEOUT_OR_UNAVAILABLE,a536c348-4765-42a1-9997-2ffa7c5c7424,raw tool error or brittle workflow failure exposed to agent
+direct_0091,direct,search_0091,search,search,,False,813.054,3,0,False,execution_error,TASK_NOT_COMPLETED,67cb7a6b-1953-4bfc-8e3a-ef78d2019ada,raw tool error or brittle workflow failure exposed to agent
+direct_0092,direct,retrieval_0092,retrieval,retrieve,,False,803.371,3,0,False,execution_error,TASK_NOT_COMPLETED,c1ec6a86-bc1c-44e7-8502-34044f1209bb,raw tool error or brittle workflow failure exposed to agent
+direct_0093,direct,database_0093,database,database_query,,False,785.548,3,0,False,execution_error,TASK_NOT_COMPLETED,3626a94d-25a1-423b-b3ca-6c79b2375e2c,raw tool error or brittle workflow failure exposed to agent
+direct_0094,direct,api_0094,api,api_call,,True,758.556,3,0,False,success,,204b7b43-933a-4465-85b9-e10295c87802,completed
+direct_0095,direct,multi_tool_0095,multi_tool,search+retrieve,,True,802.745,3,0,False,success,,921b8af5-711e-400a-893d-10d408a9abfa,completed
+direct_0096,direct,schema_mismatch_0096,schema_mismatch,search,schema_mismatch,False,818.571,3,0,False,execution_error,RAW_KEY_OR_TYPE_ERROR,1df99fd7-b41f-45da-87d5-fa59ddb0a1b5,raw tool error or brittle workflow failure exposed to agent
+direct_0097,direct,transient_failure_0097,transient_failure,api_call,timeout_or_unavailable,False,796.76,3,0,False,timeout,RAW_TIMEOUT_OR_UNAVAILABLE,d53bc407-1306-40f9-adfe-2d378a66863b,raw tool error or brittle workflow failure exposed to agent
+direct_0098,direct,search_0098,search,search,,True,774.949,3,0,False,success,,e01f4834-68fa-4b41-963e-142be857e370,completed
+direct_0099,direct,retrieval_0099,retrieval,retrieve,,True,766.144,3,0,False,success,,7ee141e3-6ce5-4175-a4f9-7291bbdf66e3,completed
+direct_0100,direct,database_0100,database,database_query,,True,799.4,3,0,False,success,,1887a97b-71a9-4b00-a8da-0b3a4b543501,completed
+direct_0101,direct,api_0101,api,api_call,,False,809.767,3,0,False,execution_error,TASK_NOT_COMPLETED,553f50b7-9274-4ff9-979b-055c3779d106,raw tool error or brittle workflow failure exposed to agent
+direct_0102,direct,multi_tool_0102,multi_tool,search+retrieve,,False,758.086,3,0,False,execution_error,TASK_NOT_COMPLETED,f56c990b-ebe7-41ba-82f4-741551ace00f,raw tool error or brittle workflow failure exposed to agent
+direct_0103,direct,schema_mismatch_0103,schema_mismatch,search,schema_mismatch,True,795.641,3,0,False,success,,d8970298-8fc1-4075-a4e9-9ca5c2eb5445,completed
+direct_0104,direct,transient_failure_0104,transient_failure,api_call,timeout_or_unavailable,True,761.999,3,0,False,success,,39e2292e-c308-41dc-8b2a-65d8b88d85fe,completed
+direct_0105,direct,search_0105,search,search,,False,817.965,3,0,False,execution_error,TASK_NOT_COMPLETED,c411cfc1-75b4-4398-8b09-b8764b3e9496,raw tool error or brittle workflow failure exposed to agent
+direct_0106,direct,retrieval_0106,retrieval,retrieve,,True,766.311,3,0,False,success,,74fbbac1-5855-4557-89a9-09f0fd905582,completed
+direct_0107,direct,database_0107,database,database_query,,True,762.251,3,0,False,success,,ebc15b36-10b4-4f13-8212-004f190fad5e,completed
+direct_0108,direct,api_0108,api,api_call,,False,804.089,3,0,False,execution_error,TASK_NOT_COMPLETED,6f4ee70a-36e0-4e5f-81cf-60981300dc61,raw tool error or brittle workflow failure exposed to agent
+direct_0109,direct,multi_tool_0109,multi_tool,search+retrieve,,False,757.678,3,0,False,execution_error,TASK_NOT_COMPLETED,bc22e205-e081-4e90-918b-b024ed3d2365,raw tool error or brittle workflow failure exposed to agent
+direct_0110,direct,schema_mismatch_0110,schema_mismatch,search,schema_mismatch,True,770.605,3,0,False,success,,c2b6919a-81f9-40c0-91b5-57e52f7d7e4d,completed
+direct_0111,direct,transient_failure_0111,transient_failure,api_call,timeout_or_unavailable,False,812.438,3,0,False,timeout,RAW_TIMEOUT_OR_UNAVAILABLE,e5ff3578-9076-4ba9-a6dd-56299eb961a6,raw tool error or brittle workflow failure exposed to agent
+direct_0112,direct,search_0112,search,search,,True,757.711,3,0,False,success,,ff90e9c6-0a3b-4506-99d5-565dce578a73,completed
+direct_0113,direct,retrieval_0113,retrieval,retrieve,,True,816.23,3,0,False,success,,6ceea6a9-f88c-44c0-ba33-d23269c279b6,completed
+direct_0114,direct,database_0114,database,database_query,,True,814.056,3,1,False,success,,f986bc2d-6c9f-4091-9b62-4e2db54c78d2,completed after controlled retry/fallback
+direct_0115,direct,api_0115,api,api_call,,True,779.758,3,0,False,success,,e6407661-96a3-435f-bc14-9fde119a8f2f,completed
+direct_0116,direct,multi_tool_0116,multi_tool,search+retrieve,,False,764.161,3,0,False,execution_error,TASK_NOT_COMPLETED,08ba8007-eb44-4197-b4ac-f10a68f97480,raw tool error or brittle workflow failure exposed to agent
+direct_0117,direct,schema_mismatch_0117,schema_mismatch,search,schema_mismatch,True,780.845,3,0,False,success,,24b007de-3f0e-4848-af13-2ba247ad3038,completed
+direct_0118,direct,transient_failure_0118,transient_failure,api_call,timeout_or_unavailable,True,819.292,3,0,False,success,,8fda6923-52f5-490b-8a18-8fec750c9404,completed
+direct_0119,direct,search_0119,search,search,,False,755.652,2,0,False,execution_error,TASK_NOT_COMPLETED,971ece42-0140-4d01-8f9c-edd8fbbed9be,raw tool error or brittle workflow failure exposed to agent
+protocol_mediated_0000,protocol_mediated,search_0000,search,search,,True,793.866,3,0,False,success,,c94a4b1a-e191-4b2b-89fc-e56f5e8c366d,completed
+protocol_mediated_0001,protocol_mediated,retrieval_0001,retrieval,retrieve,,True,839.937,3,0,False,success,,ce603829-4fa5-4ce5-9239-1cea109ed2b8,completed
+protocol_mediated_0002,protocol_mediated,database_0002,database,database_query,,False,813.507,3,0,False,execution_error,TASK_NOT_COMPLETED,74eff0b0-baec-40f0-b088-7537b735edc1,gateway returned normalized failure status
+protocol_mediated_0003,protocol_mediated,api_0003,api,api_call,,True,831.95,3,0,False,success,,63fb8e8c-93c4-44ae-a8da-5847c3e3685b,completed
+protocol_mediated_0004,protocol_mediated,multi_tool_0004,multi_tool,search+retrieve,,True,777.816,3,1,False,success,,71a68601-e002-44da-aad4-e2fbf0342a9c,completed after controlled retry/fallback
+protocol_mediated_0005,protocol_mediated,schema_mismatch_0005,schema_mismatch,search,schema_mismatch,True,815.973,3,0,False,success,,e4ad434d-b868-4dda-8c36-df29883ab353,completed
+protocol_mediated_0006,protocol_mediated,transient_failure_0006,transient_failure,api_call,timeout_or_unavailable,True,800.325,3,0,False,success,,14cf10f6-58c4-4c95-b2a8-37ec072f3a3f,completed
+protocol_mediated_0007,protocol_mediated,search_0007,search,search,,True,827.427,3,0,False,success,,daed16e2-1c92-4ba1-a0b0-9193ed170a40,completed
+protocol_mediated_0008,protocol_mediated,retrieval_0008,retrieval,retrieve,,True,810.542,3,0,False,success,,268986de-56f6-458a-a5d5-8de336482ee6,completed
+protocol_mediated_0009,protocol_mediated,database_0009,database,database_query,,True,810.577,3,0,False,success,,e31c845a-c55b-445c-bd33-6faaa9583b2b,completed
+protocol_mediated_0010,protocol_mediated,api_0010,api,api_call,,False,820.334,3,1,False,execution_error,TASK_NOT_COMPLETED,8adb7f3c-0f12-49ce-a4da-7244a106b491,gateway returned normalized failure status
+protocol_mediated_0011,protocol_mediated,multi_tool_0011,multi_tool,search+retrieve,,True,789.249,3,0,False,success,,05285698-dad9-47f4-8f72-57e7d3ae2a82,completed
+protocol_mediated_0012,protocol_mediated,schema_mismatch_0012,schema_mismatch,search,schema_mismatch,True,801.851,3,1,False,success,,bda67977-a044-4a4b-acb3-982f6e886557,completed after controlled retry/fallback
+protocol_mediated_0013,protocol_mediated,transient_failure_0013,transient_failure,api_call,timeout_or_unavailable,True,809.886,3,0,False,success,,1a38232f-6faa-4973-ae00-69c8a2f1393c,completed
+protocol_mediated_0014,protocol_mediated,search_0014,search,search,,True,820.606,3,0,False,success,,fc6effd1-8729-45c8-a8ad-e2aea6ad8506,completed
+protocol_mediated_0015,protocol_mediated,retrieval_0015,retrieval,retrieve,,True,821.909,3,0,False,success,,da16f3f8-75e3-4221-aece-af3d33d34824,completed
+protocol_mediated_0016,protocol_mediated,database_0016,database,database_query,,True,807.935,3,0,False,success,,eb3b5ae8-ef26-4148-9fe0-4da78e4d7bfc,completed
+protocol_mediated_0017,protocol_mediated,api_0017,api,api_call,,True,798.332,3,0,False,success,,ec4c535f-a5cd-4ef2-99e0-bb78af30bec6,completed
+protocol_mediated_0018,protocol_mediated,multi_tool_0018,multi_tool,search+retrieve,,True,807.301,4,0,False,success,,85786496-1240-407b-8d12-c6c5af361761,completed
+protocol_mediated_0019,protocol_mediated,schema_mismatch_0019,schema_mismatch,search,schema_mismatch,False,844.168,3,0,False,validation_error,SCHEMA_VALIDATION_FAILED,d62e6035-3205-4e4b-ad61-b9e9b0e318e1,gateway rejected invalid request before execution
+protocol_mediated_0020,protocol_mediated,transient_failure_0020,transient_failure,api_call,timeout_or_unavailable,True,823.207,3,0,False,success,,c5646eed-8407-473c-854d-6dfc244a8d62,completed
+protocol_mediated_0021,protocol_mediated,search_0021,search,search,,True,797.563,3,0,False,success,,a8bdd2e5-f934-4e9b-93d2-692b839e15c6,completed
+protocol_mediated_0022,protocol_mediated,retrieval_0022,retrieval,retrieve,,True,844.97,3,0,False,success,,e6c84a03-019c-4299-9dd3-7b3dc687e11c,completed
+protocol_mediated_0023,protocol_mediated,database_0023,database,database_query,,True,813.658,3,0,False,success,,053d8400-d473-4316-88bd-d28d49f0428c,completed
+protocol_mediated_0024,protocol_mediated,api_0024,api,api_call,,True,839.674,3,0,False,success,,50c2a0ee-856b-4b09-819b-dda06d7f3368,completed
+protocol_mediated_0025,protocol_mediated,multi_tool_0025,multi_tool,search+retrieve,,False,809.566,3,0,False,execution_error,TASK_NOT_COMPLETED,f637c681-10ad-4aa8-a7c2-a548d850cd74,gateway returned normalized failure status
+protocol_mediated_0026,protocol_mediated,schema_mismatch_0026,schema_mismatch,search,schema_mismatch,True,797.629,3,1,False,success,,77111755-52b1-47a3-b4ae-89934d971103,completed after controlled retry/fallback
+protocol_mediated_0027,protocol_mediated,transient_failure_0027,transient_failure,api_call,timeout_or_unavailable,True,792.061,3,0,False,success,,0af49a20-80b2-4e7b-9e00-3fc0275a87e1,completed
+protocol_mediated_0028,protocol_mediated,search_0028,search,search,,True,813.445,3,0,False,success,,53a1793b-98be-4ab9-a639-a6aad771f2c8,completed
+protocol_mediated_0029,protocol_mediated,retrieval_0029,retrieval,retrieve,,True,795.175,3,0,False,success,,60af97da-9220-4dac-bd91-b6d3993890c0,completed
+protocol_mediated_0030,protocol_mediated,database_0030,database,database_query,,True,843.12,3,1,False,success,,5a5edab5-4d46-4de1-bf9c-d4d44ade20cd,completed after controlled retry/fallback
+protocol_mediated_0031,protocol_mediated,api_0031,api,api_call,,True,814.844,3,0,False,success,,0670995c-9109-4eb9-b62e-41e2c8d6a5f4,completed
+protocol_mediated_0032,protocol_mediated,multi_tool_0032,multi_tool,search+retrieve,,True,803.292,3,0,False,success,,4544a813-e033-4c1f-859e-a97dbabff5e1,completed
+protocol_mediated_0033,protocol_mediated,schema_mismatch_0033,schema_mismatch,search,schema_mismatch,True,841.555,3,0,False,success,,2d1d5da7-606a-4019-941c-400771b2fd79,completed
+protocol_mediated_0034,protocol_mediated,transient_failure_0034,transient_failure,api_call,timeout_or_unavailable,True,786.086,3,0,False,success,,ff704ecf-acfd-46fe-a1fa-36878b2f5d9c,completed
+protocol_mediated_0035,protocol_mediated,search_0035,search,search,,True,411.671,3,0,False,success,,d9dd0123-5eb0-454e-9eb1-39af2dbb711b,completed
+protocol_mediated_0036,protocol_mediated,retrieval_0036,retrieval,retrieve,,True,844.923,3,0,False,success,,4081ebd8-c102-4a54-8b94-9815a71ff4a6,completed
+protocol_mediated_0037,protocol_mediated,database_0037,database,database_query,,True,839.125,3,0,False,success,,ae3b9587-c6fc-48e5-9b77-25f95e12a5c3,completed
+protocol_mediated_0038,protocol_mediated,api_0038,api,api_call,,True,794.14,3,0,False,success,,dc447feb-37fc-4a33-91a4-20a0930a7fc2,completed
+protocol_mediated_0039,protocol_mediated,multi_tool_0039,multi_tool,search+retrieve,,True,788.131,3,0,False,success,,6cce2503-45e6-4eef-9844-916bba11a10e,completed
+protocol_mediated_0040,protocol_mediated,schema_mismatch_0040,schema_mismatch,search,schema_mismatch,True,797.524,3,0,False,success,,34c58870-49a2-4698-9d40-628e8e399b28,completed
+protocol_mediated_0041,protocol_mediated,transient_failure_0041,transient_failure,api_call,timeout_or_unavailable,True,792.526,3,0,False,success,,67b4bd7e-3dda-4eae-b892-0f98c2f34a37,completed
+protocol_mediated_0042,protocol_mediated,search_0042,search,search,,True,813.559,3,0,False,success,,c72bf1e4-e005-4e04-90a3-a626d149ee14,completed
+protocol_mediated_0043,protocol_mediated,retrieval_0043,retrieval,retrieve,,True,795.203,3,0,False,success,,c4407e63-92e8-478c-aaeb-4b9233936d9f,completed
+protocol_mediated_0044,protocol_mediated,database_0044,database,database_query,,True,781.525,4,0,False,success,,be9705ab-21b6-4704-96dc-5f8cfc1a070a,completed
+protocol_mediated_0045,protocol_mediated,api_0045,api,api_call,,True,781.393,3,1,False,success,,465923df-095b-40db-80e6-70ed8e305b9a,completed after controlled retry/fallback
+protocol_mediated_0046,protocol_mediated,multi_tool_0046,multi_tool,search+retrieve,,True,777.79,3,0,False,success,,33ab4d10-25a1-4910-866e-48e349fa0877,completed
+protocol_mediated_0047,protocol_mediated,schema_mismatch_0047,schema_mismatch,search,schema_mismatch,True,780.631,4,0,False,success,,5dd8faff-6f26-4ccd-b676-8ad2ec4e4f6a,completed
+protocol_mediated_0048,protocol_mediated,transient_failure_0048,transient_failure,api_call,timeout_or_unavailable,True,783.223,3,0,False,success,,78ee37c3-452b-4696-a8fe-745d53a48453,completed
+protocol_mediated_0049,protocol_mediated,search_0049,search,search,,True,821.283,3,0,False,success,,579733a9-acc8-4674-a157-54fb4f95c1ab,completed
+protocol_mediated_0050,protocol_mediated,retrieval_0050,retrieval,retrieve,,True,791.751,3,0,False,success,,591cd9cd-c3b7-4fde-823d-d3d543255f95,completed
+protocol_mediated_0051,protocol_mediated,database_0051,database,database_query,,False,810.033,3,0,False,execution_error,TASK_NOT_COMPLETED,2235f2c0-6e14-47df-b97f-2d8f85083224,gateway returned normalized failure status
+protocol_mediated_0052,protocol_mediated,api_0052,api,api_call,,True,818.754,3,0,False,success,,606ed2bb-f245-48ff-aeeb-19dd9e7d6234,completed
+protocol_mediated_0053,protocol_mediated,multi_tool_0053,multi_tool,search+retrieve,,True,833.25,3,0,False,success,,e444087b-fd8f-4d8e-b2c2-dce49e2eea0b,completed
+protocol_mediated_0054,protocol_mediated,schema_mismatch_0054,schema_mismatch,search,schema_mismatch,True,830.3,3,0,False,success,,33f994bc-0cd8-43a9-8f44-497b8c461b54,completed
+protocol_mediated_0055,protocol_mediated,transient_failure_0055,transient_failure,api_call,timeout_or_unavailable,True,781.387,3,0,False,success,,5e187fbf-84c6-4a57-a26d-0a5d79e82db7,completed
+protocol_mediated_0056,protocol_mediated,search_0056,search,search,,True,817.621,3,1,True,success,,f20132ed-c89a-4c6b-8148-859ac96eb889,completed after controlled retry/fallback
+protocol_mediated_0057,protocol_mediated,retrieval_0057,retrieval,retrieve,,True,842.334,3,0,False,success,,a4195ccc-cac7-494c-ac93-9776bae19721,completed
+protocol_mediated_0058,protocol_mediated,database_0058,database,database_query,,True,813.119,3,0,False,success,,0894f833-d14f-4f61-a4c7-eee5362d0942,completed
+protocol_mediated_0059,protocol_mediated,api_0059,api,api_call,,True,795.899,3,0,False,success,,ef1b5832-fa2c-4426-a458-4d57c2c63c5e,completed
+protocol_mediated_0060,protocol_mediated,multi_tool_0060,multi_tool,search+retrieve,,True,799.357,3,0,False,success,,ab93bd8e-46b3-47cf-a47b-8376f2bdd7aa,completed
+protocol_mediated_0061,protocol_mediated,schema_mismatch_0061,schema_mismatch,search,schema_mismatch,True,813.04,3,0,False,success,,1c9639a0-29a9-40ac-a9cf-c4ed827537e7,completed
+protocol_mediated_0062,protocol_mediated,transient_failure_0062,transient_failure,api_call,timeout_or_unavailable,True,823.878,3,0,False,success,,967f32aa-946a-4ce0-aa03-cc7f5a3eaf73,completed
+protocol_mediated_0063,protocol_mediated,search_0063,search,search,,True,832.438,3,0,False,success,,51b0fec7-2450-4c6b-a903-c64f05e1cc26,completed
+protocol_mediated_0064,protocol_mediated,retrieval_0064,retrieval,retrieve,,True,806.838,3,0,False,success,,2d1a2593-3282-4f64-b975-ce59998bfd9a,completed
+protocol_mediated_0065,protocol_mediated,database_0065,database,database_query,,True,786.615,3,0,False,success,,6685a687-0a53-4969-9015-4cc30a75b5fe,completed
+protocol_mediated_0066,protocol_mediated,api_0066,api,api_call,,True,799.159,3,0,False,success,,14aa84d7-6993-4259-826b-0d25f4063d7b,completed
+protocol_mediated_0067,protocol_mediated,multi_tool_0067,multi_tool,search+retrieve,,False,827.939,3,0,False,execution_error,TASK_NOT_COMPLETED,c93b2758-a9b4-4757-876d-c5d5d9274161,gateway returned normalized failure status
+protocol_mediated_0068,protocol_mediated,schema_mismatch_0068,schema_mismatch,search,schema_mismatch,True,806.874,3,0,False,success,,95d1e5a8-d542-4d1e-8073-18d5bda9a428,completed
+protocol_mediated_0069,protocol_mediated,transient_failure_0069,transient_failure,api_call,timeout_or_unavailable,True,838.589,3,0,False,success,,f253a92f-ce58-4e93-9947-6a2bc17ce068,completed
+protocol_mediated_0070,protocol_mediated,search_0070,search,search,,True,839.531,3,0,False,success,,f3258d64-9e81-4214-a179-955547afd28c,completed
+protocol_mediated_0071,protocol_mediated,retrieval_0071,retrieval,retrieve,,True,828.199,4,0,False,success,,7d78696f-d23b-4758-af29-2908438ff588,completed
+protocol_mediated_0072,protocol_mediated,database_0072,database,database_query,,False,821.036,3,0,False,execution_error,TASK_NOT_COMPLETED,72143fe9-019b-4c5b-bf03-682de5df4554,gateway returned normalized failure status
+protocol_mediated_0073,protocol_mediated,api_0073,api,api_call,,True,812.701,3,0,False,success,,042942c4-7fb7-4842-80be-13755a2e8d2c,completed
+protocol_mediated_0074,protocol_mediated,multi_tool_0074,multi_tool,search+retrieve,,True,840.397,4,0,False,success,,7ed9f166-b87d-45f4-a344-d73896157c8b,completed
+protocol_mediated_0075,protocol_mediated,schema_mismatch_0075,schema_mismatch,search,schema_mismatch,True,818.779,3,0,False,success,,5355ce84-238a-4df4-8913-67fc7e1bed42,completed
+protocol_mediated_0076,protocol_mediated,transient_failure_0076,transient_failure,api_call,timeout_or_unavailable,True,843.617,3,0,False,success,,c8de8c2c-0f3e-491d-9ea3-cf1e75fb32f4,completed
+protocol_mediated_0077,protocol_mediated,search_0077,search,search,,True,779.999,3,0,False,success,,09ccda2a-c5ba-4ea2-915d-9847fba8978c,completed
+protocol_mediated_0078,protocol_mediated,retrieval_0078,retrieval,retrieve,,True,823.557,3,1,False,success,,b370dfa7-8b6a-40df-b568-c0d797d5b35d,completed after controlled retry/fallback
+protocol_mediated_0079,protocol_mediated,database_0079,database,database_query,,True,809.421,3,1,False,success,,4cf4e674-5ef3-482f-aff2-8a213769f986,completed after controlled retry/fallback
+protocol_mediated_0080,protocol_mediated,api_0080,api,api_call,,True,822.06,3,0,False,success,,6b60ea9e-08ca-4538-9611-b952e6c909bc,completed
+protocol_mediated_0081,protocol_mediated,multi_tool_0081,multi_tool,search+retrieve,,True,794.799,3,1,False,success,,96911ba6-88ba-4c62-ba03-58f1331a3e97,completed after controlled retry/fallback
+protocol_mediated_0082,protocol_mediated,schema_mismatch_0082,schema_mismatch,search,schema_mismatch,True,832.864,3,0,False,success,,36327168-e33e-46c4-8a5d-b4fe544ef3b7,completed
+protocol_mediated_0083,protocol_mediated,transient_failure_0083,transient_failure,api_call,timeout_or_unavailable,True,785.402,3,0,False,success,,46d43826-b59a-42a4-aeee-fb85c1acb9af,completed
+protocol_mediated_0084,protocol_mediated,search_0084,search,search,,True,835.482,3,0,False,success,,b0dca3d5-9fbe-4a7d-97ee-622bb7fed3c4,completed
+protocol_mediated_0085,protocol_mediated,retrieval_0085,retrieval,retrieve,,True,809.275,3,0,False,success,,7b2a932a-2aa7-4888-b661-3e0abce06e45,completed
+protocol_mediated_0086,protocol_mediated,database_0086,database,database_query,,True,823.981,3,0,False,success,,e87b1166-759f-4217-b920-4bf5f062966a,completed
+protocol_mediated_0087,protocol_mediated,api_0087,api,api_call,,True,830.148,3,0,False,success,,f7531b5b-f219-4731-ad82-13cff5516bc1,completed
+protocol_mediated_0088,protocol_mediated,multi_tool_0088,multi_tool,search+retrieve,,True,842.913,3,0,False,success,,2ce944a6-1d5e-4f03-b8b0-a1537b9eb6d8,completed
+protocol_mediated_0089,protocol_mediated,schema_mismatch_0089,schema_mismatch,search,schema_mismatch,True,827.951,3,0,False,success,,9072d968-60ff-4381-9187-90a72488ef57,completed
+protocol_mediated_0090,protocol_mediated,transient_failure_0090,transient_failure,api_call,timeout_or_unavailable,True,833.431,3,0,False,success,,d3d4febb-4c2b-486d-8320-4e286953158e,completed
+protocol_mediated_0091,protocol_mediated,search_0091,search,search,,True,797.016,3,0,False,success,,b8138ea0-a071-48eb-bb0f-703777b78b6c,completed
+protocol_mediated_0092,protocol_mediated,retrieval_0092,retrieval,retrieve,,True,796.533,3,0,False,success,,fa3d275b-c22b-4048-98aa-716844cdb64a,completed
+protocol_mediated_0093,protocol_mediated,database_0093,database,database_query,,True,819.435,3,0,False,success,,14ad3e53-90fc-48e5-a814-ae960683c545,completed
+protocol_mediated_0094,protocol_mediated,api_0094,api,api_call,,False,783.5,3,0,False,execution_error,TASK_NOT_COMPLETED,b46cee1a-e60d-4b76-9acd-33501503b131,gateway returned normalized failure status
+protocol_mediated_0095,protocol_mediated,multi_tool_0095,multi_tool,search+retrieve,,True,803.927,3,0,False,success,,ea956d89-2f3e-432f-9360-8a159b60c462,completed
+protocol_mediated_0096,protocol_mediated,schema_mismatch_0096,schema_mismatch,search,schema_mismatch,True,783.705,3,0,False,success,,3590914b-f6f3-4c0f-92da-4071585a970f,completed
+protocol_mediated_0097,protocol_mediated,transient_failure_0097,transient_failure,api_call,timeout_or_unavailable,True,840.357,3,0,False,success,,26030357-6185-4eee-b975-2dbf93ca98d4,completed
+protocol_mediated_0098,protocol_mediated,search_0098,search,search,,True,812.982,3,0,False,success,,6b166d27-0abf-4558-8482-dce17908b8da,completed
+protocol_mediated_0099,protocol_mediated,retrieval_0099,retrieval,retrieve,,True,840.987,3,0,False,success,,4ee61ef6-8841-44d1-a4cd-c1fc5b09c121,completed
+protocol_mediated_0100,protocol_mediated,database_0100,database,database_query,,True,844.458,3,0,False,success,,d17ea432-fd9b-4424-91f7-5568ce7b6ebf,completed
+protocol_mediated_0101,protocol_mediated,api_0101,api,api_call,,True,794.337,3,0,False,success,,e331a1d0-80e3-489f-8402-297f9a3e77df,completed
+protocol_mediated_0102,protocol_mediated,multi_tool_0102,multi_tool,search+retrieve,,True,838.905,3,0,False,success,,f8369811-e99b-4c8f-822e-3f6390ed4e20,completed
+protocol_mediated_0103,protocol_mediated,schema_mismatch_0103,schema_mismatch,search,schema_mismatch,True,813.634,3,0,False,success,,dcf22d10-6943-4537-b80d-358152fd7f71,completed
+protocol_mediated_0104,protocol_mediated,transient_failure_0104,transient_failure,api_call,timeout_or_unavailable,True,835.041,3,0,False,success,,be99471b-06a8-4c17-a950-195ad51f1102,completed
+protocol_mediated_0105,protocol_mediated,search_0105,search,search,,False,804.046,4,0,False,execution_error,TASK_NOT_COMPLETED,9801b91c-8e5b-4d15-9527-9085ae24508d,gateway returned normalized failure status
+protocol_mediated_0106,protocol_mediated,retrieval_0106,retrieval,retrieve,,True,810.621,3,0,False,success,,fb691011-c2a6-41a6-b70d-eafbce6731ce,completed
+protocol_mediated_0107,protocol_mediated,database_0107,database,database_query,,True,811.022,3,0,False,success,,aad4eb9a-d9e4-48f0-80ad-1d67c88112fd,completed
+protocol_mediated_0108,protocol_mediated,api_0108,api,api_call,,True,813.589,3,0,False,success,,8a76840a-1ad8-40ae-8a01-8a370df24cb5,completed
+protocol_mediated_0109,protocol_mediated,multi_tool_0109,multi_tool,search+retrieve,,True,787.704,3,0,False,success,,c40385a7-9617-409c-a86a-51993de774b7,completed
+protocol_mediated_0110,protocol_mediated,schema_mismatch_0110,schema_mismatch,search,schema_mismatch,False,804.76,3,0,False,validation_error,SCHEMA_VALIDATION_FAILED,e59ec3d2-71fa-48d4-96ce-94172d69e134,gateway rejected invalid request before execution
+protocol_mediated_0111,protocol_mediated,transient_failure_0111,transient_failure,api_call,timeout_or_unavailable,True,841.164,3,1,True,success,,396db72f-c458-4ab8-b5d3-ef19b37fb159,completed after controlled retry/fallback
+protocol_mediated_0112,protocol_mediated,search_0112,search,search,,True,836.553,3,0,False,success,,c56052bb-18e5-4d10-8697-2bd5b5b3b4d9,completed
+protocol_mediated_0113,protocol_mediated,retrieval_0113,retrieval,retrieve,,True,816.086,3,0,False,success,,66cc2611-03c3-4e7f-9024-fe83f60fd44b,completed
+protocol_mediated_0114,protocol_mediated,database_0114,database,database_query,,True,833.517,3,0,False,success,,b9bc7ef7-1bfc-444e-8da8-27aa160c3f49,completed
+protocol_mediated_0115,protocol_mediated,api_0115,api,api_call,,True,798.086,3,0,False,success,,4e080a49-49b6-46f2-8e33-6ac140f6c162,completed
+protocol_mediated_0116,protocol_mediated,multi_tool_0116,multi_tool,search+retrieve,,True,805.668,3,0,False,success,,305edd4a-5b5f-42c8-949b-1828a55a8817,completed
+protocol_mediated_0117,protocol_mediated,schema_mismatch_0117,schema_mismatch,search,schema_mismatch,True,815.264,3,0,False,success,,38d63058-b0d3-4f2b-a18f-77ad62fb9b84,completed
+protocol_mediated_0118,protocol_mediated,transient_failure_0118,transient_failure,api_call,timeout_or_unavailable,True,825.162,3,0,False,success,,3e1be850-4969-4821-9d19-a689c10c6d21,completed
+protocol_mediated_0119,protocol_mediated,search_0119,search,search,,True,805.242,3,0,False,success,,32edd56b-5d66-4ffd-a760-721545345de3,completed

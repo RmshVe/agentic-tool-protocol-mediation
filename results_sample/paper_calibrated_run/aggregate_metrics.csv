@@ -1,0 +1,3 @@
+architecture,runs,success_rate,success_rate_paper_rounding,avg_latency_ms,avg_latency_s_paper_rounding,avg_reasoning_iterations,avg_reasoning_iterations_paper_rounding,avg_retries,avg_retries_paper_rounding,fallback_rate
+direct,120,0.6,0.6,790.0,0.79,2.975,2.98,0.0833,0.083,0.0
+protocol_mediated,120,0.9167,0.92,810.0,0.81,3.05,3.05,0.0917,0.092,0.0167
